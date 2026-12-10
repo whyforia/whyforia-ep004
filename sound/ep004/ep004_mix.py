@@ -23,7 +23,7 @@ LINES = json.load(open(lines_path))
 IDS = [l["id"] for l in LINES]
 
 # ------------------------------------------------------------------ pacing (gap AFTER the line, seconds)
-GAP = 0.6
+GAP = 0.7
 SECTION_GAP = 2.0
 GAPS = {
     "a0": 0.8, "a0b": 1.0, "a3": 1.1, "a4": 0.7, "a7": 0.7, "a8": 0.8, "a9": 0.8, "a10": 1.4,
