@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "e5c",
+    "text": "Three in four agreed with one simple sentence. The future is frightening.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 0.917,
+        "heard": "Three and four agreed with one simple sentence.  The future is frightening.",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
