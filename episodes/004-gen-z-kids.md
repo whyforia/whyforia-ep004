@@ -29,6 +29,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **b1** Pew Research asked Americans aged eighteen to thirty-four without children a simple question.
 - **b2** Do you want kids one day? About half said yes. Three in ten said they're not sure.
 - **b3** Only about one in five said a clear no.
+- **b3b** And here's a surprise. Young men were more likely to say yes than young women. Fifty-seven percent, against forty-five.
 - **b4** The United Nations went bigger. More than a hundred thousand young adults, in seventy-three countries.
 - **b5** Two kids was the ideal almost everywhere.
 - **b6** And the number one reason to have them wasn't duty, or the economy, or the government asking.
@@ -46,6 +47,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **c2** That's before college.
 - **c3** Childcare for a baby alone runs about seventeen thousand dollars a year.
 - **c3b** And the total jumped by a quarter in just two years.
+- **c3c** On average, parents of young kids now spend more than a fifth of their income on them.
 - **c4** Dan and Maya do the maths on a napkin. Rent. Student loans. Two salaries. One car.
 - **c5** Then they add the baby column.
 - **c6** The napkin runs out of space.
@@ -79,6 +81,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **e4** Among Americans under fifty who don't plan to have kids, almost four in ten named the state of the world.
 - **e5** About one in four named the climate.
 - **e5b** In a study of ten thousand young people across ten countries, almost four in ten said climate change made them hesitant to have children.
+- **e5c** Three in four agreed with one simple sentence. The future is frightening.
 - **e6** You could say that's just talk. People say all sorts of things in surveys.
 - **e7** So researchers in the Netherlands followed people for years, to see who actually had a child.
 - **e8** The ones who believed the next generation would have it worse were less likely to become parents.
@@ -94,6 +97,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **f4** But look at what we do know.
 - **f5** Gallup asked Gen Zee how AI makes them feel. Four in ten said anxious.
 - **f6** Excitement fell to about one in five. Anger went up, to about three in ten.
+- **f6b** And it's not just the young. Half of all Americans now say AI worries them more than it excites them. In twenty twenty-one, it was about a third.
 - **f7** Most Americans under thirty think AI will make people worse at forming real relationships.
 - **f8** And remember the checklist. Box number two was a stable job.
 - **f9** In our last video, we saw where AI hits first. The first job. The bottom rung of the ladder.
@@ -112,6 +116,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **g6** Most people would call that good news.
 - **g7** And it can turn around. South Korea had the lowest birth rate on Earth.
 - **g8** After two years of more weddings, it's rising again, as of the date this video was made.
+- **g8b** From zero point seven two children per woman in twenty twenty-three, to zero point eight last year.
 - **g9** Still far from what a country needs. But it's not a one-way street.
 - **g10** Even the UN puts it this way. The real crisis isn't that people don't want children. It's that so many can't have the families they want.
 

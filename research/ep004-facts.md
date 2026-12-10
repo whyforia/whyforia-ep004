@@ -21,6 +21,7 @@ Cerința proprietarului (12:45): **frica de viitor, inclusiv incertitudinea lega
 - Sursa: https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/
 
 ## S4. Pew Research Center — cei sub 50 care spun că probabil nu vor avea copii (iul 2024)
+- Pew feb 2024 (S3): bărbații tineri fără copii **57%** vor copii, femeile **45%**.
 - Ponderea adulților sub 50 de ani fără copii care spun că probabil nu vor avea: **37% (2018) → 47% (2023)**.
 - Motive majore (sondaj 29 apr–19 mai 2024, 770 de adulți de 18–49 de ani): **pur și simplu nu vor 57%**; vor să se concentreze pe altceva 44%; **îngrijorări despre starea lumii 38%**; nu-și permit 36%; **mediul / schimbările climatice 26%**; n-au găsit partenerul potrivit 24%.
 - **Important pentru onestitate:** cel mai des motiv al celor care nu vor copii e „pur și simplu nu vreau”. Episodul nu poate spune că toți vor copii; spune că **majoritatea tinerilor încă vor sau sunt nehotărâți (S3)**, iar „nu vreau” nu e egoism, e o alegere.
@@ -49,7 +50,7 @@ Cerința proprietarului (12:45): **frica de viitor, inclusiv incertitudinea lega
 
 ## S8. LendingTree — costul unui copil (SUA)
 - Raportul 2026 (date mai ales din 2024): costul creșterii unui copil până la 18 ani = **$303.418**, prima dată peste $300.000; în primii 5 ani ~$29.325 pe an (îngrijirea unui bebeluș ~$17.264/an). Raportul 2025: $297.674, +25,3% față de 2023.
-- Nu include facultatea.
+- Nu include facultatea. Raportul 2025: părinții cheltuie în medie **22,6% din venit** pe un copil mic (Business Insider/AOL citând LendingTree).
 - Surse: https://www.lendingtree.com/debt-consolidation/raising-a-child-study/ · Fortune, 12 apr 2026
 
 ## S9. Frica de viitor ca factor real (nu doar declarat)
@@ -64,7 +65,7 @@ Cerința proprietarului (12:45): **frica de viitor, inclusiv incertitudinea lega
 - Surse: https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx · https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/
 
 ## S11. Clima — studiul Lancet (context, nu titlu)
-- Hickman et al., Lancet Planetary Health (2021): 10.000 de tineri de 16–25 de ani din 10 țări; **39%** ezită să aibă copii din cauza schimbărilor climatice; 75% spun că „viitorul e înfricoșător”. Un studiu similar pe ~16.000 de tineri americani (2024) dă **52%**. *(De verificat articolul 2024 direct înainte de a-l cita; până atunci folosim doar cifra din 2021.)*
+- Hickman et al., Lancet Planetary Health (2021): 10.000 de tineri de 16–25 de ani din 10 țări; **39%** ezită să aibă copii din cauza schimbărilor climatice; 75% spun că „viitorul e înfricoșător”. Un studiu similar pe ~16.000 de tineri americani (2024) dă **52%**. *(De verificat articolul 2024 direct înainte de a-l cita; până atunci folosim doar cifra din 2021.)* În același studiu din 2021: **75%** spun că „viitorul e înfricoșător”.
 
 ## S12. Contra-argumente și context (partea cinstită, ca la ep. 003)
 - **Nu doar Gen Z:** fertilitatea scade în SUA de aproape două decenii (GFR −~23% din 2007, S1); o parte mare din scădere vine din **nașterile la adolescente (−72% din 2007)** și din amânare (S1, S2) — nu e totul „criză”.
