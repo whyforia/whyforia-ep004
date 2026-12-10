@@ -1,0 +1,230 @@
+[
+  {
+    "id": "a5",
+    "text": "And the explanation you'll hear is simple. Young people are selfish.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "And the explanation you'll hear is simple. Young people are selfish.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Only about one in five said a clear no.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.778,
+        "heard": "Only about 1 in 5 said a clear no.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.778,
+        "heard": "Only about 1 in 5 said a clear no.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 211,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Only about one in five said a clear no.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "Now it's one point eight. Fewer kids, later. Not none.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.7,
+        "heard": "Now it's 1.8. Fewer kids later. Not none.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.7,
+        "heard": "Now it's 1.8. Fewer kids, later. Not none.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.7,
+        "heard": "Now it's 1.8. Fewer kids, later. Not none.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "Then they add the baby column.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "Then they add the baby column.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Ask young adults what they need before a child, and they don't say a bigger TV.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Ask young adults what they need before a child, and they don't say a bigger TV.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "And look at last year. Births fell among women in their twenties. But rose among women in their early thirties.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 0.9,
+        "heard": "And look at last year, births fell among women in their 20s.  But rose among women in their early 30s.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "About one in four named the climate.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.714,
+        "heard": "About 1 in 4 named the climate.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "about one in four named the climate",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "And now there's a fear their parents never had to think about.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "And now there's a fear their parents never had to think about.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "In our last video, we saw where AI hits first. The first job. The bottom rung of the ladder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "In our last video we saw where AI hits first, the first job, the bottom rung of the ladder.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "Births have been falling for almost twenty years. Long before Gen Zee was old enough to decide anything.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 0.833,
+        "heard": "Berths have been falling for almost 20 years, long before Gen Z was old enough to decide  anything.",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 0.889,
+        "heard": "Births have been falling for almost 20 years, long before Gen Z was old enough to decide  anything.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "Not yet, Mum.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "Not yet, Mum.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "And tell us in the comments. What's the one box you're still waiting to tick?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "And tell us in the comments, what's the one box you're still waiting to tick?",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
