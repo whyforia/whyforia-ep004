@@ -1,0 +1,198 @@
+[
+  {
+    "id": "a0",
+    "text": "A small room with a cot nobody sleeps in. Dan and Maya stand in the doorway and don't go in.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 1.0,
+        "heard": "A small room with a cot nobody sleeps in.  Dan and Maya stand in the doorway and don't go in.",
+        "gen_s": 6.8
+      }
+    ]
+  },
+  {
+    "id": "a7",
+    "text": "But when you actually ask them, most of them still want kids.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "But when you actually ask them, most of them still want kids.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "Two kids was the ideal almost everywhere.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "Two kids was the ideal almost everywhere.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "text": "The question is: waiting for what?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "The question is, waiting for what?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "And they're not unusual. In an earlier UN survey across fourteen countries, the top barrier wasn't desire.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 0.941,
+        "heard": "And they're not unusual. In an earlier UN survey across 14 countries, the top  barrier wasn't desire.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "In the UN survey: financial security, eighty-eight percent. A stable job, eighty-seven. Feeling emotionally ready, eighty-five.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 8.07,
+        "words_heard": 0.632,
+        "heard": "In the UN survey, financial security 88%, a stable job 87, feeling emotionally ready  85.",
+        "gen_s": 6.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 9.27,
+        "words_heard": 0.632,
+        "heard": "In the UN survey, financial security, 88%.  A stable job, 87.  Feeling emotionally ready, 85.",
+        "gen_s": 7.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 8.47,
+        "words_heard": 0.632,
+        "heard": "In the UN survey, financial security, 88%, a stable job, 87, feeling emotionally ready,  85.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "text": "The problem with later is that it doesn't always come.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "The problem with later is that it doesn't always come.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "You could say that's just talk. People say all sorts of things in surveys.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "You could say that's just talk. People say all sorts of things in surveys.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "Does AI make you want to wait on kids?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "Does AI make you want to wait on kids?",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "So, late one night, Dan says it out loud. If a machine can do my job in five years, what can I promise a kid?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.27,
+        "words_heard": 1.0,
+        "heard": "So late one night, Dan says it out loud.  If a machine can do my job in five years, what can I promise a kid?",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Most people would call that good news.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Most people would call that good news.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "She said not yet. And for most of her generation, not yet means: when the boxes are ticked.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "She said not yet, and for most of her generation, not yet means, when the boxes are ticked.",
+        "gen_s": 4.8
+      }
+    ]
+  }
+]
