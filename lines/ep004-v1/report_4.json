@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "g8b",
+    "text": "From zero point seven two children per woman in twenty twenty-three, to zero point eight last year.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.444,
+        "heard": "from 0.72 children per woman in 2023 to 0.8 last year.",
+        "gen_s": 5.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.444,
+        "heard": "from 0.72 children per woman in 2023 to 0.8 last year.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.444,
+        "heard": "from 0.72 children per woman in 2023 to 0.8 last year.",
+        "gen_s": 5.0
+      }
+    ]
+  }
+]
