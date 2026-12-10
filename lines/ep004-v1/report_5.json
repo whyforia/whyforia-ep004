@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a4",
+    "text": "That silence is happening at millions of tables. The American birth rate just hit a record low.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "That silence is happening at millions of tables.  The American birth rate just hit a record low.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "Do you want kids one day? About half said yes. Three in ten said they're not sure.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Do you want kids one day? About half said yes. Three in ten said they're not sure.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "And the plans are shrinking. A decade ago, young Americans planned on about two point three kids.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.824,
+        "heard": "And the plans are shrinking.  A decade ago, young Americans planned on about 2.3 kids.",
+        "gen_s": 6.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.824,
+        "heard": "and the plans are shrinking. A decade ago, young Americans planned on about 2.3 kids.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.824,
+        "heard": "And the plans are shrinking.  A decade ago, young Americans planned on about 2.3 kids.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Dan and Maya do the maths on a napkin. Rent. Student loans. Two salaries. One car.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Dan and Maya do the maths on a napkin rent student loans two salaries one car",
+        "gen_s": 6.3
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "It fits a cot, if the door stays open. The rent is almost half their pay.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "It fits a cot if the door stays open. The rent is almost half their pay.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "Now it's twenty-seven and a half. In big cities, twenty-eight and a half.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.733,
+        "heard": "now it's 27 and a half in big cities 28 and a half",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.733,
+        "heard": "Now it's 27 and a half. In big cities, 28 and a half.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.33,
+        "words_heard": 0.333,
+        "heard": "Now it's 27.5  In big cities, 28.5",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "Among Americans under fifty who don't plan to have kids, almost four in ten named the state of the world.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.95,
+        "heard": "Among Americans under 50 who don't plan to have kids, almost four in ten named the state of the world.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "e11",
+    "text": "Fear doesn't stay in the head. It shows up in the birth numbers.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 0.923,
+        "heard": "Thea doesn't stay in the head. It shows up in the birth numbers.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "And remember the checklist. Box number two was a stable job.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And remember the checklist.  Box number two was a stable job.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "And that isn't selfish either. It's a choice. A real one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And that isn't selfish either. It's a choice. A real one.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "Back at Sunday lunch, Maya finally answers.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Back at Sunday lunch, Maya finally answers.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "h7c",
+    "text": "It's still empty. But she doesn't close the door this time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "It's still empty, but she doesn't close the door this time.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
