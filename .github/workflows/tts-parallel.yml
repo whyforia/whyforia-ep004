@@ -1,0 +1,94 @@
+name: tts-parallel (narrator voice, 8 CPU jobs)
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        default: sound/ep003/ep003_lines.json
+        required: true
+      name:
+        description: "output folder on voice-tests: lines/<name>/"
+        default: ep003-v2
+        required: true
+      only:
+        description: "optional: only these line ids (space/comma separated)"
+        default: ""
+      seed_base:
+        description: "optional seed offset (re-roll takes)"
+        default: "11"
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          repository: Zyphra/ZONOS3-Mini
+          ref: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
+          path: zonos
+      - run: cd zonos && git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
+      - id: cbuild
+        uses: actions/cache@v4
+        with:
+          path: zonos/servers/ggml/build
+          key: zonos3-cli-77a3baf-portable-v3
+      - if: steps.cbuild.outputs.cache-hit != 'true'
+        run: |
+          cd zonos/servers/ggml
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null
+          cmake --build build -j"$(nproc)" --target zonos3-cli spk-encoder-cli
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: zonos3-gguf-ptq-steer-spk-v2
+      - run: |
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+          pip install -q -U huggingface_hub faster-whisper soundfile numpy
+          if [ ! -f models/gguf/spk-encoder.gguf ]; then
+            hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/steer.gguf gguf/spk-encoder.gguf --local-dir models
+          fi
+      - name: Seed offset
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = "${{ inputs.lines }}"
+          L = json.load(open(p))
+          base = int("${{ inputs.seed_base }}")
+          for l in L:
+              l.setdefault("seed", base)
+          json.dump(L, open("/tmp/lines.json", "w"))
+          PY
+      - name: Render my share
+        env:
+          PARTS: "8"
+          PART: ${{ matrix.part }}
+          ONLY: ${{ inputs.only }}
+        run: python3 scripts/tts_lines.py /tmp/lines.json out voices/whyforia_narrator_v1.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-${{ inputs.name }}-${{ matrix.part }}
+          path: out/
+      - name: Publish
+        if: always()
+        env:
+          NAME: ${{ inputs.name }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/pub && cp out/* /tmp/pub/ 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            rm -rf pubrepo && git clone -q --depth 1 --branch voice-tests "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pubrepo 2>/dev/null \
+              || (mkdir pubrepo && cd pubrepo && git init -q && git checkout -q -b voice-tests && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}")
+            cd pubrepo && mkdir -p "lines/$NAME" && cp /tmp/pub/* "lines/$NAME/" && git add lines && git commit -qm "tts $NAME part ${{ matrix.part }}" && git push -q origin voice-tests && cd .. && break
+            cd ..; sleep $((RANDOM % 15 + 5))
+          done

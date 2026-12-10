@@ -1,0 +1,40 @@
+name: asr on final mix (CPU)
+on:
+  workflow_dispatch:
+    inputs:
+      ep:
+        description: "episode id, e.g. ep003"
+        default: ep003
+      model:
+        default: large-v3
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      EP: ${{ inputs.ep }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done) && pip install -q faster-whisper
+      - name: Cut lines from the final audio
+        run: |
+          git fetch --depth 1 origin renders
+          git show FETCH_HEAD:audio/${EP}_audio.m4a > /tmp/${EP}_audio.m4a
+          python3 scripts/cut_mix_lines.py /tmp/${EP}_audio.m4a graphics/motion/${EP}_full.timeline.json sound/${EP}/${EP}_lines.json /tmp/mixlines
+      - env:
+          ASR_MODEL: ${{ inputs.model }}
+          ASR_LOWP: "0.6"
+        run: python scripts/asr_check.py /tmp/mixlines asr_report.md
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          cp asr_report.md /tmp/
+          git fetch --depth 1 origin renders && git switch -c renders FETCH_HEAD
+          mkdir -p reports && cp /tmp/asr_report.md reports/${EP}_mix_asr_${GITHUB_RUN_NUMBER}_${{ inputs.model }}.md
+          git add reports && git commit -m "${EP} mix ASR ${GITHUB_RUN_NUMBER} ${{ inputs.model }}" && (git push origin HEAD:renders || (git pull --rebase origin renders && git push origin HEAD:renders))

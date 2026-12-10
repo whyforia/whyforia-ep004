@@ -1,0 +1,75 @@
+name: tts-lines (narrator voice for a list of lines, CPU)
+# The Whyforia narrator (voices/whyforia_narrator_v1.json) for every line of a lines.json, with the official ZONOS3
+# ggml CLI on CPU; each line checked with ASR and re-rendered on failure. Output: voice-tests branch, lines/<name>/.
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        description: "lines JSON in the repo"
+        default: sound/ep003/ep003_lines.json
+        required: true
+      name:
+        description: "output folder name"
+        default: ep003
+        required: true
+      voice:
+        description: "voice preset"
+        default: voices/whyforia_narrator_v1.json
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          repository: Zyphra/ZONOS3-Mini
+          ref: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
+          path: zonos
+      - shell: bash
+        run: cd zonos && git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
+      - id: cbuild
+        uses: actions/cache@v4
+        with:
+          path: zonos/servers/ggml/build
+          key: zonos3-cli-77a3baf-portable-v3
+      - if: steps.cbuild.outputs.cache-hit != 'true'
+        shell: bash
+        run: 'cd zonos/servers/ggml
+
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null
+
+          cmake --build build -j"$(nproc)" --target zonos3-cli spk-encoder-cli
+
+          '
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: zonos3-gguf-ptq-steer-spk-v2
+      - shell: bash
+        run: "(for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)\npip install -q -U huggingface_hub faster-whisper soundfile numpy\nif [ ! -f models/gguf/spk-encoder.gguf ]; then\n  hf\
+          \ download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/steer.gguf gguf/spk-encoder.gguf --local-dir models\nfi\nls -la models/gguf zonos/servers/ggml/build/zonos3-cli zonos/servers/ggml/build/spk-encoder-cli\n"
+      - name: Render lines
+        env:
+          LINES: ${{ inputs.lines }}
+          VOICE: ${{ inputs.voice }}
+        run: python3 scripts/tts_lines.py "$LINES" out "$VOICE"
+      - name: Publish to voice-tests
+        if: always()
+        env:
+          NAME: ${{ inputs.name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/pub && cp out/* /tmp/pub/ 2>/dev/null || true
+          if git fetch -q --depth 1 origin voice-tests; then git switch -q -c voice-tests FETCH_HEAD; else git switch -q --orphan voice-tests; fi
+          D="lines/${NAME}"; mkdir -p "$D" && cp /tmp/pub/* "$D"/
+          git add "$D" && git commit -qm "tts lines ${NAME} (run ${GITHUB_RUN_NUMBER})" && git push -q origin voice-tests

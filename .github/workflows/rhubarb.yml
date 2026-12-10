@@ -1,0 +1,36 @@
+name: rhubarb lip sync (mouth shapes from voice lines, CPU)
+# Rhubarb Lip Sync (MIT) turns a voice line into timed mouth shapes A-H, X -> blender/visemes/<name>.json
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: "space separated name=path pairs, path on the voice-tests branch, e.g. b4=lines/ep003/b4.wav"
+        required: true
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Rhubarb
+        run: |
+          curl -fsSL -o rh.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip
+          unzip -q rh.zip -d rh && RH=$(find rh -name rhubarb -type f | head -1) && chmod +x $RH && echo "RH=$PWD/$RH" >> $GITHUB_ENV
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+      - name: Mouth shapes
+        run: |
+          git fetch -q --depth 1 origin voice-tests
+          mkdir -p blender/visemes /tmp/w
+          for it in ${{ inputs.items }}; do
+            n=${it%%=*}; p=${it#*=}
+            git show FETCH_HEAD:$p > /tmp/w/$n.in.wav
+            ffmpeg -v error -y -i /tmp/w/$n.in.wav -ac 1 -ar 16000 -c:a pcm_s16le /tmp/w/$n.wav
+            $RH -q -f json -r phonetic --extendedShapes GHX /tmp/w/$n.wav -o blender/visemes/$n.json
+            echo "$n: $(python3 -c "import json;print(len(json.load(open('blender/visemes/$n.json'))['mouthCues']))") cues"
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add blender/visemes && git commit -qm "visemes (rhubarb)" && (git push || (git pull --rebase && git push))

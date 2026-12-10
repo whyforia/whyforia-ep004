@@ -1,0 +1,46 @@
+name: mix ep003 (voice + original score, CPU)
+# Places the narrator lines, renders the original score (sound/ep003/score.py), ducks, masters to -14 LUFS,
+# and writes the timeline (with per-word times) the graphics read.
+on:
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: "folder on the voice-tests branch with <id>.wav per line"
+        default: "lines/ep003-v1"
+permissions:
+  contents: write
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+          pip install -q numpy scipy soundfile pyloudnorm faster-whisper
+      - name: Voice from voice-tests
+        run: |
+          git fetch -q --depth 1 origin voice-tests
+          mkdir -p vo && git archive FETCH_HEAD "${{ inputs.voice }}" | tar -x -C vo
+          ls "vo/${{ inputs.voice }}" | head; echo "VDIR=vo/${{ inputs.voice }}" >> $GITHUB_ENV
+      - name: Mix
+        run: python3 sound/ep003/ep003_mix.py sound/ep003/ep003_lines.json "$VDIR" ep003_mix.wav graphics/motion/ep003_full.timeline.json --words
+      - name: Loudness check
+        run: |
+          ffmpeg -hide_banner -nostats -i ep003_mix.wav -af ebur128=peak=true -f null - 2>&1 | tail -14
+          ffmpeg -v error -y -i ep003_mix.wav -c:a aac -b:a 256k ep003_audio.m4a
+          ffmpeg -v error -y -i ep003_mix.wav -c:a libmp3lame -q:a 2 ep003_audio.mp3
+      - name: Timeline to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add graphics/motion/ep003_full.timeline.json && git commit -qm "ep003 timeline (mix run ${GITHUB_RUN_NUMBER})" && (git push -q || (git pull -q --rebase && git push -q)) || true
+      - name: Audio to renders
+        run: |
+          mkdir -p /tmp/pub && cp ep003_audio.m4a ep003_audio.mp3 graphics/motion/ep003_full.timeline.json /tmp/pub/
+          if git fetch -q --depth 1 origin renders; then git switch -q -c renders FETCH_HEAD; else git switch -q --orphan renders; git rm -rq . 2>/dev/null || true; fi
+          mkdir -p audio && cp /tmp/pub/ep003_audio.m4a /tmp/pub/ep003_audio.mp3 /tmp/pub/ep003_full.timeline.json audio/
+          git add audio && git commit -qm "ep003 audio (mix run ${GITHUB_RUN_NUMBER})" && git push -q origin renders

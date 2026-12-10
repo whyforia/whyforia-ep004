@@ -1,0 +1,111 @@
+name: blender (3D scenes, CPU)
+
+# Headless Blender 4.2 LTS on standard runners (public repo = free minutes, no GPU, no HF quota).
+# mode=stills: renders the listed frames of one scene and pushes PNGs to renders:blender/stills-<run>/
+# mode=clip:   splits all frames over 20 parallel jobs, joins them into an MP4 -> renders:blender/<scene>.mp4
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: "script, e.g. blender/ep003/scene.py"
+        required: true
+      mode:
+        description: "stills | clip"
+        default: stills
+      frames:
+        description: "stills only: frame numbers, comma separated"
+        default: "1,60,120,200"
+      samples:
+        default: "48"
+      res:
+        description: "percent of 1920x1080"
+        default: "100"
+
+permissions:
+  contents: write
+
+env:
+  BL_URL: https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      slots: ${{ steps.s.outputs.slots }}
+    steps:
+      - id: s
+        run: |
+          if [ "${{ inputs.mode }}" = "clip" ]; then echo 'slots=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]' >> $GITHUB_OUTPUT
+          else echo 'slots=[0]' >> $GITHUB_OUTPUT; fi
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: ${{ fromJson(needs.plan.outputs.slots) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-4.2.3
+      - name: Blender
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null
+          if [ ! -x ~/blender/blender ]; then mkdir -p ~/blender && curl -fsSL "$BL_URL" | tar -xJ -C ~/blender --strip-components=1; fi
+          ~/blender/blender --version | head -1
+          nproc
+      - name: Frames
+        run: |
+          N=$(~/blender/blender -b -P "${{ inputs.scene }}" --python-expr "import bpy;print('FRAMES',bpy.context.scene.frame_end)" 2>/dev/null | grep '^FRAMES' | awk '{print $2}')
+          echo "frames=$N"
+          if [ "${{ inputs.mode }}" = "clip" ]; then
+            L=$(python3 -c "print(','.join(str(f) for f in range(1,$N+1) if (f-1)%20==${{ matrix.slot }}))")
+          else L="${{ inputs.frames }}"; fi
+          echo "LIST=$L" >> $GITHUB_ENV
+      - name: Render
+        env:
+          SB_SAMPLES: ${{ inputs.samples }}
+          SB_RES: ${{ inputs.res }}
+          SB_OUT: /tmp/sb/f_
+        run: |
+          mkdir -p /tmp/sb
+          T0=$(date +%s)
+          ~/blender/blender -b -P "${{ inputs.scene }}" -t 0 -f "$LIST" 2>&1 | grep -E "Saved|Error|Traceback|rror" | tail -40
+          echo "seconds: $(( $(date +%s) - T0 )) for frames $LIST"
+          ls /tmp/sb | head; ls /tmp/sb/*.png > /dev/null || { echo "no frames rendered"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.slot }}
+          path: /tmp/sb/*.png
+          retention-days: 2
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: renders
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+          merge-multiple: true
+      - name: Publish
+        run: |
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+          NAME=$(basename "${{ inputs.scene }}" .py)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ inputs.mode }}" = "clip" ]; then
+            mkdir -p blender
+            ffmpeg -v error -y -framerate 30 -i art/f_%04d.png -c:v libx264 -preset slow -crf 12 -pix_fmt yuv420p blender/${NAME}.mp4
+            ls -la blender/${NAME}.mp4
+          else
+            D=blender/stills-${GITHUB_RUN_NUMBER}-${NAME}; mkdir -p $D
+            for f in art/*.png; do ffmpeg -v error -y -i $f -q:v 3 $D/$(basename $f .png).jpg; done
+          fi
+          git add blender && git commit -qm "blender ${NAME} ${{ inputs.mode }} run ${GITHUB_RUN_NUMBER}" && (git push || (git pull --rebase && git push))

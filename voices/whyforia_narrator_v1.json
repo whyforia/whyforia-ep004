@@ -1,0 +1,16 @@
+{
+  "name": "Whyforia Narrator v1",
+  "chosen": "2026-12-07, by the owner: candidate B of voice-design run 4",
+  "base": "Cillian_en-Irish_M_1",
+  "base_embedding": "assets/default_voices/English/Cillian_en-Irish_M_1.embedding.npy",
+  "controls": {
+    "accents_en.british": 1.5,
+    "texture.deep": 2,
+    "identity.age": 0.6,
+    "room.clean": 4,
+    "emotions.serene": 4,
+    "delivery.tempo": 3
+  },
+  "words_per_second": 2.8,
+  "note": "Rendered with the official ZONOS3 ggml CLI: base speaker embedding (inside the ZONOS checkout) + Voice Studio controls as --control. The controls include hidden-space ones (calm, tempo) that a cloned embedding alone cannot carry, so production renders use this preset, not only the clone embedding."
+}

@@ -1,0 +1,88 @@
+name: voice QA (two ASR models + timing, CPU)
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "folder on voice-tests with <id>.wav"
+        default: lines/ep003-v1
+      lines:
+        default: sound/ep003/ep003_lines.json
+      only:
+        default: ""
+      mix:
+        description: "true = check the lines as heard in the final mix (renders:audio/ep003_audio.m4a)"
+        default: "false"
+permissions:
+  contents: write
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q faster-whisper soundfile numpy num2words
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3-medium-en-v1
+      - if: inputs.mix != 'true'
+        run: |
+          git fetch -q --depth 1 origin voice-tests
+          mkdir -p vo && git archive FETCH_HEAD "${{ inputs.dir }}" | tar -x -C vo
+      - if: inputs.mix == 'true'
+        run: |
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+          git fetch -q --depth 1 origin renders
+          git show FETCH_HEAD:audio/ep003_audio.m4a > /tmp/mix.m4a
+          git show FETCH_HEAD:audio/ep003_full.timeline.json > /tmp/tl.json
+          mkdir -p "vo/${{ inputs.dir }}"
+          python3 - <<'PY'
+          import json, subprocess
+          tl = json.load(open("/tmp/tl.json"))
+          for l in tl["lines"]:
+              s = max(0, l["start"] - 0.12); d = l["end"] - l["start"] + 0.24
+              subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", "/tmp/mix.m4a",
+                              "-ac", "1", "-ar", "16000", f"vo/${{ inputs.dir }}/{l['id']}.wav"], check=True)
+          PY
+      - env:
+          PARTS: "6"
+          PART: ${{ matrix.part }}
+          ONLY: ${{ inputs.only }}
+        run: python3 scripts/voice_qa.py "${{ inputs.lines }}" "vo/${{ inputs.dir }}" qa_${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-${{ matrix.part }}
+          path: qa_${{ matrix.part }}.json
+  merge:
+    needs: qa
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: qa
+      - run: |
+          python3 - <<'PY'
+          import json, glob
+          R = []
+          for f in glob.glob("qa/*/*.json"):
+              R += json.load(open(f))
+          R.sort(key=lambda r: r["id"])
+          json.dump(R, open("voice_qa.json", "w"), indent=1)
+          bad = [r for r in R if not r.get("ok")]
+          print(len(R), "lines,", len(bad), "to check")
+          for r in bad:
+              print(r["id"], r.get("both_missed"), r.get("extra_both"), r.get("closed"), r.get("pause_max"), r.get("tail_cut"), r.get("heard", {}).get("large-v3"))
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          mkdir -p reports && cp voice_qa.json "reports/voice_qa_${GITHUB_RUN_NUMBER}.json"
+          git add reports && git commit -qm "voice QA ${GITHUB_RUN_NUMBER}" && (git push -q || (git pull -q --rebase && git push -q))
