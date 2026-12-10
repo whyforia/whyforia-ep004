@@ -17,7 +17,7 @@ os.makedirs(OUT, exist_ok=True)
 W, H = 1920, 1080
 T = 1.7
 DAN = Char("dan", seed=1, skin=hexc("F1C9A5"))
-MAYA = Char("maya", seed=2, skin=hexc("B07A55"))
+MAYA = Char("maya", seed=2, skin=hexc("B07A55"), hair=hexc("7A4528"), hair_style="pony")
 
 
 def canvas():
@@ -122,7 +122,7 @@ for k, col in enumerate((CORAL, MINT, GOLD, SKYB)):                          # m
     line(c, [(960, 200), (960 + 120 * math.cos(a), 300)], 4, INK)
     c.new_path(); c.arc(960 + 120 * math.cos(a), 320, 22, 0, 2 * math.pi); fillstroke(c, col, 5)
 big_char(c, DAN, 470, 1080, 1.15, facing=1, action="idle", look=(1, 0), mouth="flat")
-big_char(c, MAYA, 1450, 1080, 1.15, facing=-1, action="chin", look=(-1, 0), mouth="sad", brow="sad")
+big_char(c, MAYA, 1450, 1080, 1.15, facing=-1, action="chin", look=(-1, 0), mouth="sad", brow="up")
 stroke_text(c, "MAYBE NEVER?", 960, 1020, 170, WHITE)
 paths.append(save(s, "ep004_sketch_T3_maybe_never.png"))
 
