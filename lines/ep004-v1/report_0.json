@@ -1,32 +1,16 @@
 [
   {
-    "id": "b3b",
-    "text": "And here's a surprise. Young men were more likely to say yes than young women. Fifty-seven percent, against forty-five.",
-    "ok": false,
+    "id": "e5c",
+    "text": "Three out of four agreed with one simple sentence. The future is frightening.",
+    "ok": true,
     "tries": [
       {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 6.93,
-        "words_heard": 0.762,
-        "heard": "And here's a surprise. Young men were more likely to say yes than young women.  57% against 45.",
-        "gen_s": 4.8
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 6.87,
-        "words_heard": 0.762,
-        "heard": "And here's a surprise. Young men were more likely to say yes than young women.  57% against 45%",
-        "gen_s": 5.4
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 7.2,
-        "words_heard": 0.762,
-        "heard": "And here's a surprise. Young men were more likely to say yes than young women.  57% against 45%",
-        "gen_s": 5.0
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Three out of four agreed with one simple sentence, the future is frightening.",
+        "gen_s": 4.4
       }
     ]
   }
