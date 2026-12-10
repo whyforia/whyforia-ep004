@@ -1,0 +1,123 @@
+[
+ {
+  "id": "a1",
+  "text": "Sunday lunch. Maya's mum puts down the potatoes and asks the question.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 2.61,
+  "heard": {
+   "large-v3": "sunday lunch maya's mum puts down the potatoes and asks the question",
+   "medium.en": "sunday lunch maya's mum puts down the potatoes and asks the question"
+  },
+  "ok": true
+ },
+ {
+  "id": "b11",
+  "text": "That's not a generation that stopped wanting. That's a generation that's waiting.",
+  "dur": 4.47,
+  "both_missed": [
+   "that"
+  ],
+  "extra_both": [
+   "that's"
+  ],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.68,
+  "heard": {
+   "large-v3": "that's not a generation that's stopped wanting that's a generation that's waiting",
+   "medium.en": "that's not a generation that's stopped wanting that's a generation that's waiting"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "Childcare for a baby alone runs about seventeen thousand dollars a year.",
+  "dur": 4.0,
+  "both_missed": [
+   "thousand",
+   "dollars"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "childcare for a baby alone runs about seventeen zero a year",
+   "medium.en": "childcare for a baby alone runs about seventeen zero a year"
+  },
+  "ok": false
+ },
+ {
+  "id": "f9b",
+  "text": "If the first rung is shaky, everything you build on top of it feels shaky too. A home. A mortgage. A family.",
+  "dur": 7.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "if the first rung is shaky everything you build on top of it feels shaky too a home a mortgage a family",
+   "medium.en": "if the first rung is shaky everything you build on top of it feels shaky too a home a mortgage a family"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "Now, to be fair, this isn't the whole story.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.28,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "now to be fair this isn't the whole story",
+   "medium.en": "now to be fair this isn't the whole story"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "And it can turn around. South Korea had the lowest birth rate on Earth.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "and it can turn around south korea had the lowest birth rate on earth",
+   "medium.en": "and it can turn around south korea had the lowest birth rate on earth"
+  },
+  "ok": false
+ },
+ {
+  "id": "h5",
+  "text": "A home. A job that won't vanish. A future that feels like it will still be there.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "a home a job that won't vanish a future that feels like it will still be there",
+   "medium.en": "a home a job that won't vanish a future that feels like it will still be there"
+  },
+  "ok": true
+ }
+]
