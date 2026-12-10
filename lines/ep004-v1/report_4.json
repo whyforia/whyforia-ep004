@@ -1,17 +1,1 @@
-[
-  {
-    "id": "g1",
-    "text": "Now, to be fair, this isn't the whole story.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 31,
-        "ok": true,
-        "dur_s": 2.67,
-        "words_heard": 1.0,
-        "heard": "Now, to be fair, this isn't the whole story.",
-        "gen_s": 2.7
-      }
-    ]
-  }
-]
+[]
