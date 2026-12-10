@@ -1,17 +1,1 @@
-[
-  {
-    "id": "h5",
-    "text": "A home. A job that won't vanish. A future that feels like it will still be there.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 31,
-        "ok": true,
-        "dur_s": 4.87,
-        "words_heard": 1.0,
-        "heard": "A home. A job that won't vanish. A future that feels like it will still be there.",
-        "gen_s": 5.7
-      }
-    ]
-  }
-]
+[]
