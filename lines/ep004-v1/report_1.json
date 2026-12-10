@@ -1,0 +1,198 @@
+[
+  {
+    "id": "a0b",
+    "text": "To understand why, you have to go back to last Sunday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "To understand why, you have to go back to last Sunday.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "a8",
+    "text": "So why aren't they having them?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "So why aren't they having them?",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "And the number one reason to have them wasn't duty, or the economy, or the government asking.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "And the number one reason to have them wasn't duty, or the economy, or the government asking.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Start with the bill. Raising one child in America to age eighteen now costs over three hundred thousand dollars.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.47,
+        "words_heard": 0.684,
+        "heard": "Start with a bill.  Raising one child in America to age 18 now costs over $300,000.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.737,
+        "heard": "Start with the bill. Raising one child in America to age 18 now costs over $300,000.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.684,
+        "heard": "Start with a bill. Raising one child in America to age 18 now costs over $300,000.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "It was money. Almost four in ten said the cost would keep them from the family they wanted.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "It was money.  Almost four in ten said the cost would keep them from the family they wanted.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "Then a home with a second room. A partner they trust. Childcare they can afford.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Then a home with a second room, a partner they trust, childcare they can afford.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "text": "And the next box on the list isn't about money at all.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "And the next box on the list isn't about money at all.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "So researchers in the Netherlands followed people for years, to see who actually had a child.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "So researchers in the Netherlands followed people for years to see who actually had a child.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "But look at what we do know.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "But look at what we do know.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "text": "And Maya asks the question underneath. What job will our kid even have?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "And Maya asks the question underneath.  What job will our kid even have?",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "And it can turn around. South Korea had the lowest birth rate on Earth.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "And it can turn around.  South Korea had the lowest birth rate on Earth.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "A home. A job that won't vanish. A future that feels like it will still be there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "A home. A job that won't vanish. A future that feels like it will still be there.",
+        "gen_s": 3.7
+      }
+    ]
+  }
+]
