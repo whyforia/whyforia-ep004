@@ -1,0 +1,1573 @@
+[
+ {
+  "id": "a0",
+  "text": "A small room with a cot nobody sleeps in. Dan and Maya stand in the doorway and don't go in.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "a small room with a cot nobody sleeps in dan and maya stand in the doorway and don't go in",
+   "medium.en": "a small room with a cot nobody sleeps in dan and maya stand in the doorway and don't go in"
+  },
+  "ok": true
+ },
+ {
+  "id": "a0b",
+  "text": "To understand why, you have to go back to last Sunday.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "to understand why you have to go back to last sunday",
+   "medium.en": "to understand why you have to go back to last sunday"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1",
+  "text": "Sunday lunch. Maya's mum puts down the potatoes and asks the question.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": true,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "sunday lunch maya's mum puts down the potatoes and asks the question",
+   "medium.en": "sunday lunch maya's mum puts down the potatoes and asks the question"
+  },
+  "ok": false
+ },
+ {
+  "id": "a10",
+  "text": "Let's start with what they actually want.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "let's start with what they actually want",
+   "medium.en": "let's start with what they actually want"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "So. When are you two giving me a grandchild?",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "so when are you two giving me a grandchild",
+   "medium.en": "so when are you two giving me a grandchild"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "Dan looks at his plate. Maya laughs, a little too loud. Nobody answers.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "dan looks at his plate maya laughs a little too loud nobody answers",
+   "medium.en": "dan looks at his plate maya laughs a little too loud nobody answers"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "That silence is happening at millions of tables. The American birth rate just hit a record low.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "that silence is happening at millions of tables the american birth rate just hit a record low",
+   "medium.en": "that silence is happening at millions of tables the american birth rate just hit a record low"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "And the explanation you'll hear is simple. Young people are selfish.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "and the explanation you'll hear is simple young people are selfish",
+   "medium.en": "and the explanation you'll hear is simple young people are selfish"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "They want travel, brunch and freedom. Not nappies and sleepless nights.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.43,
+  "heard": {
+   "large-v3": "they want travel brunch and freedom not nappies and sleepless nights",
+   "medium.en": "they want travel brunch and freedom not nappies and sleepless nights"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "But when you actually ask them, most of them still want kids.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "but when you actually ask them most of them still want kids",
+   "medium.en": "but when you actually ask them most of them still want kids"
+  },
+  "ok": true
+ },
+ {
+  "id": "a8",
+  "text": "So why aren't they having them?",
+  "dur": 1.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "so why aren't they having them",
+   "medium.en": "so why aren't they having them"
+  },
+  "ok": true
+ },
+ {
+  "id": "a9",
+  "text": "In the next ten minutes: the price, the checklist, the fear, and one new fear that no survey has measured yet.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.22,
+  "heard": {
+   "large-v3": "in the next ten minutes the price the checklist the fear and one new fear that no survey has measured yet",
+   "medium.en": "in the next ten minutes the price the checklist the fear and one new fear that no survey has measured yet"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "Pew Research asked Americans aged eighteen to thirty-four without children a simple question.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "pew research asked americans aged eighteen to thirty four without children a simple question",
+   "medium.en": "pew research asked americans aged eighteen to thirty four without children a simple question"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "Now it's one point eight. Fewer kids, later. Not none.",
+  "dur": 4.07,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.46,
+  "heard": {
+   "large-v3": "now it's one eight fewer kids later not none",
+   "medium.en": "now it's one eight fewer kids later not none"
+  },
+  "ok": false
+ },
+ {
+  "id": "b11",
+  "text": "That's not a generation that stopped wanting. That's a generation that's waiting.",
+  "dur": 4.73,
+  "both_missed": [
+   "that"
+  ],
+  "extra_both": [
+   "that's"
+  ],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "that's not a generation that's stopped wanting that's a generation that's waiting",
+   "medium.en": "that's not a generation that's stopped wanting that's a generation that's waiting"
+  },
+  "ok": false
+ },
+ {
+  "id": "b12",
+  "text": "The question is: waiting for what?",
+  "dur": 2.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 2.43,
+  "heard": {
+   "large-v3": "the question is waiting for what",
+   "medium.en": "the question is waiting for what"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "Do you want kids one day? About half said yes. Three in ten said they're not sure.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "do you want kids one day about half said yes three in ten said they're not sure",
+   "medium.en": "do you want kids one day about half said yes three in ten said they're not sure"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "Only about one in five said a clear no.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "only about one in five said a clear no",
+   "medium.en": "only about one in five said a clear no"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "The United Nations went bigger. More than a hundred thousand young adults, in seventy-three countries.",
+  "dur": 5.53,
+  "both_missed": [
+   "a",
+   "thousand"
+  ],
+  "extra_both": [
+   "one",
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "the united nations went bigger more than one hundred zero young adults in seventy three countries",
+   "medium.en": "the united nations went bigger more than one hundred zero young adults in seventy three countries"
+  },
+  "ok": false
+ },
+ {
+  "id": "b5",
+  "text": "Two kids was the ideal almost everywhere.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "two kids was the ideal almost everywhere",
+   "medium.en": "two kids was the ideal almost everywhere"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "And the number one reason to have them wasn't duty, or the economy, or the government asking.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "and the number one reason to have them wasn't duty or the economy or the government asking",
+   "medium.en": "and the number one reason to have them wasn't duty or the economy or the government asking"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "Eight in ten said joy.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "eight in ten said joy",
+   "medium.en": "eight in ten said joy"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "Even among people aged thirty-five to thirty-nine with no children yet, most still want to be parents.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "even among people aged thirty five to thirty nine with no children yet most still want to be parents",
+   "medium.en": "even among people aged thirty five to thirty nine with no children yet most still want to be parents"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8b",
+  "text": "What's changing is the timing, and the number. Among Americans under fifty without kids, the share who say they'll probably never have them rose from under four in ten to almost half in five years.",
+  "dur": 11.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.98,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "what's changing is the timing and the number among americans under fifty without kids the share who say they'll probably never have them rose from under four in ten to almost half in five years",
+   "medium.en": "what's changing is the timing and the number among americans under fifty without kids the share who say they'll probably never have them rose from under four in ten to almost half in five years"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "And the plans are shrinking. A decade ago, young Americans planned on about two point three kids.",
+  "dur": 6.13,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.24,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "and the plans are shrinking a decade ago young americans planned on about two three kids",
+   "medium.en": "and the plans are shrinking a decade ago young americans planned on about two three kids"
+  },
+  "ok": false
+ },
+ {
+  "id": "c1",
+  "text": "Start with the bill. Raising one child in America to age eighteen now costs over three hundred thousand dollars.",
+  "dur": 6.6,
+  "both_missed": [
+   "thousand",
+   "dollars"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": false,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "start with the bill raising one child in america to age eighteen now costs over three hundred zero",
+   "medium.en": "start with the bill raising one child in america to age eighteen now costs over three hundred zero"
+  },
+  "ok": false
+ },
+ {
+  "id": "c10",
+  "text": "Which brings us to the second problem. Where would the baby even sleep?",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "which brings us to the second problem where would the baby even sleep",
+   "medium.en": "which brings us to the second problem where would the baby even sleep"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "That's before college.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.55,
+  "heard": {
+   "large-v3": "that's before college",
+   "medium.en": "that's before college"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "Childcare for a baby alone runs about seventeen thousand dollars a year.",
+  "dur": 3.53,
+  "both_missed": [
+   "thousand",
+   "dollars"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "childcare for a baby alone runs about seventeen zero a year",
+   "medium.en": "childcare for a baby alone runs about seventeen zero a year"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3b",
+  "text": "And the total jumped by a quarter in just two years.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "and the total jumped by a quarter in just two years",
+   "medium.en": "and the total jumped by a quarter in just two years"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "Dan and Maya do the maths on a napkin. Rent. Student loans. Two salaries. One car.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.45,
+  "heard": {
+   "large-v3": "dan and maya do the maths on a napkin rent student loans two salaries one car",
+   "medium.en": "dan and maya do the maths on a napkin rent student loans two salaries one car"
+  },
+  "ok": false
+ },
+ {
+  "id": "c5",
+  "text": "Then they add the baby column.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "then they add the baby column",
+   "medium.en": "then they add the baby column"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "The napkin runs out of space.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "the napkin runs out of space",
+   "medium.en": "the napkin runs out of space"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "And they're not unusual. In an earlier UN survey across fourteen countries, the top barrier wasn't desire.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "and they're not unusual in an earlier un survey across fourteen countries the top barrier wasn't desire",
+   "medium.en": "and they're not unusual in an earlier un survey across fourteen countries the top barrier wasn't desire"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "It was money. Almost four in ten said the cost would keep them from the family they wanted.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "it was money almost four in ten said the cost would keep them from the family they wanted",
+   "medium.en": "it was money almost four in ten said the cost would keep them from the family they wanted"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "In the UN's newest survey, seven in ten named money and housing as a real barrier.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "in the un's newest survey seven in ten named money and housing as a real barrier",
+   "medium.en": "in the un's newest survey seven in ten named money and housing as a real barrier"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Dan and Maya go to see a two-bedroom flat. The agent calls the second room cosy.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "dan and maya go to see a two bedroom flat the agent calls the second room cosy",
+   "medium.en": "dan and maya go to see a two bedroom flat the agent calls the second room cosy"
+  },
+  "ok": false
+ },
+ {
+  "id": "d10",
+  "text": "And look at last year. Births fell among women in their twenties. But rose among women in their early thirties.",
+  "dur": 6.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "and look at last year births fell among women in their s but rose among women in their early s",
+   "medium.en": "and look at last year births fell among women in their twenties but rose among women in their early thirties"
+  },
+  "ok": false
+ },
+ {
+  "id": "d11",
+  "text": "It's not that they said no. They said later.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "it's not that they said no they said later",
+   "medium.en": "it's not that they said no they said later"
+  },
+  "ok": true
+ },
+ {
+  "id": "d12",
+  "text": "The problem with later is that it doesn't always come.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "the problem with later is that it doesn't always come",
+   "medium.en": "the problem with later is that it doesn't always come"
+  },
+  "ok": true
+ },
+ {
+  "id": "d13",
+  "text": "And the next box on the list isn't about money at all.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.83,
+  "heard": {
+   "large-v3": "and the next box on the list isn't about money at all",
+   "medium.en": "and the next box on the list isn't about money at all"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "It fits a cot, if the door stays open. The rent is almost half their pay.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.64,
+  "heard": {
+   "large-v3": "it fits a cot if the door stays open the rent is almost half their pay",
+   "medium.en": "it fits a cot if the door stays open the rent is almost half their pay"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "Ask young adults what they need before a child, and they don't say a bigger TV.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "ask young adults what they need before a child and they don't say a bigger tv",
+   "medium.en": "ask young adults what they need before a child and they don't say a bigger tv"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "They give you a checklist.",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "they give you a checklist",
+   "medium.en": "they give you a checklist"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "In the UN survey: financial security, eighty-eight percent. A stable job, eighty-seven. Feeling emotionally ready, eighty-five.",
+  "dur": 8.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.35,
+  "heard": {
+   "large-v3": "in the un survey financial security eighty eight percent a stable job eighty seven percent feeling emotionally ready eighty five percent",
+   "medium.en": "in the un survey financial security eighty eight percent a stable job eighty seven feeling emotionally ready eighty five"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "Then a home with a second room. A partner they trust. Childcare they can afford.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "then a home with a second room a partner they trust child care they can afford",
+   "medium.en": "then a home with a second room a partner they trust childcare they can afford"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6b",
+  "text": "And remember box number five. In our dating video, we saw how hard it has become just to find the partner.",
+  "dur": 6.67,
+  "both_missed": [
+   "the"
+  ],
+  "extra_both": [
+   "a"
+  ],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "and remember box number five in our dating video we saw how hard it has become just to find a partner",
+   "medium.en": "and remember box number five in our dating video we saw how hard it has become just to find a partner"
+  },
+  "ok": false
+ },
+ {
+  "id": "d7",
+  "text": "None of those boxes is new. What's new is how long each one takes to tick.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "none of those boxes is new what's new is how long each one takes to tick",
+   "medium.en": "none of those boxes is new what's new is how long each one takes to tick"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "In nineteen seventy, the average American mother had her first child at twenty-one.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "in nineteen seventy the average american mother had her first child at twenty one",
+   "medium.en": "in nineteen seventy the average american mother had her first child at twenty one"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "Now it's twenty-seven and a half. In big cities, twenty-eight and a half.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "now it's twenty seven and a half in big cities twenty eight and a half",
+   "medium.en": "now it's twenty seven and a half in big cities twenty eight and a half"
+  },
+  "ok": true
+ },
+ {
+  "id": "e1",
+  "text": "Do you believe the world your child grows up in will be okay?",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.15,
+  "heard": {
+   "large-v3": "do you believe the world your child grows up in will be okay",
+   "medium.en": "do you believe the world your child grows up in will be okay"
+  },
+  "ok": true
+ },
+ {
+  "id": "e10",
+  "text": "Just a darker picture of tomorrow.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.64,
+  "heard": {
+   "large-v3": "just a darker picture of tomorrow",
+   "medium.en": "just a darker picture of tomorrow"
+  },
+  "ok": true
+ },
+ {
+  "id": "e11",
+  "text": "Fear doesn't stay in the head. It shows up in the birth numbers.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "fear doesn't stay in the head it shows up in the birth numbers",
+   "medium.en": "fear doesn't stay in the head it shows up in the birth numbers"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "Climate. Wars. Pandemics. Prices that only go up.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 1.97,
+  "heard": {
+   "large-v3": "climate wars pandemics prices that only go up",
+   "medium.en": "climate wars pandemics prices that only go up"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "In the UN survey across fourteen countries, about one in five said fears about the future would cut their family short.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "in the un survey across fourteen countries about one in five said fears about the future would cut their family short",
+   "medium.en": "in the un survey across fourteen countries about one in five said fears about the future would cut their family short"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "Among Americans under fifty who don't plan to have kids, almost four in ten named the state of the world.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "among americans under fifty who don't plan to have kids almost four in ten named the state of the world",
+   "medium.en": "among americans under fifty who don't plan to have kids almost four in ten named the state of the world"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "About one in four named the climate.",
+  "dur": 2.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "about one in four named the climate",
+   "medium.en": "about one in four named the climate"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5b",
+  "text": "In a study of ten thousand young people across ten countries, almost four in ten said climate change made them hesitant to have children.",
+  "dur": 7.4,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "in a study of ten zero young people across ten countries almost four in ten said climate change made them hesitant to have children",
+   "medium.en": "in a study of ten zero young people across ten countries almost four in ten said climate change made them hesitant to have children"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6",
+  "text": "You could say that's just talk. People say all sorts of things in surveys.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "you could say that's just talk people say all sorts of things in surveys",
+   "medium.en": "you could say that's just talk people say all sorts of things in surveys"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "So researchers in the Netherlands followed people for years, to see who actually had a child.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "so researchers in the netherlands followed people for years to see who actually had a child",
+   "medium.en": "so researchers in the netherlands followed people for years to see who actually had a child"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "The ones who believed the next generation would have it worse were less likely to become parents.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "the ones who believed the next generation would have it worse were less likely to become parents",
+   "medium.en": "the ones who believed the next generation would have it worse were less likely to become parents"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "Even after accounting for their own money and their own jobs.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "even after accounting for their own money and their own jobs",
+   "medium.en": "even after accounting for their own money and their own jobs"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "And now there's a fear their parents never had to think about.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.0,
+  "heard": {
+   "large-v3": "and now there's a fear their parents never had to think about",
+   "medium.en": "and now there's a fear their parents never had to think about"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10",
+  "text": "So, late one night, Dan says it out loud. If a machine can do my job in five years, what can I promise a kid?",
+  "dur": 7.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "so late one night dan says it out loud if a machine can do my job in five years what can i promise a kid",
+   "medium.en": "so late one night dan says it out loud if a machine can do my job in five years what can i promise a kid"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11",
+  "text": "And Maya asks the question underneath. What job will our kid even have?",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.14,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "and maya asks the question underneath what job will our kid even have",
+   "medium.en": "and maya asks the question underneath what job will our kid even have"
+  },
+  "ok": false
+ },
+ {
+  "id": "f12",
+  "text": "Nobody knows. And a future nobody can picture is exactly the kind of future that makes people wait.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "nobody knows and a future nobody can picture is exactly the kind of future that makes people wait",
+   "medium.en": "nobody knows and a future nobody can picture is exactly the kind of future that makes people wait"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "Here's the honest part first. No big survey has asked this exact question yet.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.87,
+  "heard": {
+   "large-v3": "here's the honest part first no big survey has asked this exact question yet",
+   "medium.en": "here's the honest part first no big survey has asked this exact question yet"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "Does AI make you want to wait on kids?",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.56,
+  "heard": {
+   "large-v3": "does ai make you want to wait on kids",
+   "medium.en": "does ai make you want to wait on kids"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "But look at what we do know.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.63,
+  "heard": {
+   "large-v3": "but look at what we do know",
+   "medium.en": "but look at what we do know"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "Gallup asked Gen Zee how AI makes them feel. Four in ten said anxious.",
+  "dur": 4.6,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "gallup asked gen z how ai makes them feel four in ten said anxious",
+   "medium.en": "gallop asked gen z how ai makes them feel four in ten said anxious"
+  },
+  "ok": false
+ },
+ {
+  "id": "f6",
+  "text": "Excitement fell to about one in five. Anger went up, to about three in ten.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "excitement fell to about one in five anger went up to about three in ten",
+   "medium.en": "excitement fell to about one in five anger went up to about three in ten"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "Most Americans under thirty think AI will make people worse at forming real relationships.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "most americans under thirty think ai will make people worse at forming real relationships",
+   "medium.en": "most americans under thirty think ai will make people worse at forming real relationships"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "And remember the checklist. Box number two was a stable job.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "and remember the checklist box number two was a stable job",
+   "medium.en": "and remember the checklist box number two was a stable job"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "In our last video, we saw where AI hits first. The first job. The bottom rung of the ladder.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "in our last video we saw where ai hits first the first job the bottom rung of the ladder",
+   "medium.en": "in our last video we saw where ai hits first the first job the bottom rung of the ladder"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9b",
+  "text": "If the first rung is shaky, everything you build on top of it feels shaky too. A home. A loan. A family.",
+  "dur": 8.07,
+  "both_missed": [
+   "a",
+   "loan"
+  ],
+  "extra_both": [
+   "alone"
+  ],
+  "closed": true,
+  "pause_max": 1.16,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "if the first rung is shaky everything you build on top of it feels shaky too a home alone a family",
+   "medium.en": "if the first rung is shaky everything you build on top of it feels shaky too a home alone a family"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1",
+  "text": "Now, to be fair, this isn't the whole story.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.08,
+  "tail_cut": true,
+  "wps": 3.86,
+  "heard": {
+   "large-v3": "now to be fair this isn't the whole story",
+   "medium.en": "now to be fair this isn't the whole story"
+  },
+  "ok": false
+ },
+ {
+  "id": "g10",
+  "text": "Even the UN puts it this way. The real crisis isn't that people don't want children. It's that so many can't have the families they want.",
+  "dur": 7.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.39,
+  "heard": {
+   "large-v3": "even the un puts it this way the real crisis isn't that people don't want children it's that so many can't have the families they want",
+   "medium.en": "even the un puts it this way the real crisis isn't that people don't want children it's that so many can't have the families they want"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "Some people simply don't want children. Among Americans under fifty who don't plan to, that was the top reason.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "some people simply don't want children among americans under fifty who don't plan to that was the top reason",
+   "medium.en": "some people simply don't want children among americans under fifty who don't plan to that was the top reason"
+  },
+  "ok": false
+ },
+ {
+  "id": "g3",
+  "text": "And that isn't selfish either. It's a choice. A real one.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "and that isn't selfish either it's a choice a real one",
+   "medium.en": "and that isn't selfish either it's a choice a real one"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "Births have been falling for almost twenty years. Long before Gen Zee was old enough to decide anything.",
+  "dur": 5.73,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "births have been falling for almost twenty years long before gen z was old enough to decide anything",
+   "medium.en": "births have been falling for almost twenty years long before gen z was old enough to decide anything"
+  },
+  "ok": false
+ },
+ {
+  "id": "g5",
+  "text": "Part of the drop is teen pregnancies, which are down more than seventy percent since two thousand seven.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "part of the drop is team pregnancies which are down more than seventy percent since two thousand and seven",
+   "medium.en": "part of the drop is teen pregnancies which are down more than seventy percent since two thousand and seven"
+  },
+  "ok": false
+ },
+ {
+  "id": "g6",
+  "text": "Most people would call that good news.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "most people would call that good news",
+   "medium.en": "most people would call that good news"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "And it can turn around. South Korea had the lowest birth rate on Earth.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": false,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "south korea had the lowest birth rate on earth",
+   "medium.en": "and it can turn around south korea had the lowest birthrate on earth for more information visit our website"
+  },
+  "ok": false
+ },
+ {
+  "id": "g8",
+  "text": "After two years of more weddings, it's rising again, as of the date this video was made.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "after two years of more weddings it's rising again as of the date this video was made",
+   "medium.en": "after two years of more weddings it's rising again as of the date this video was made"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "Still far from what a country needs. But it's not a one-way street.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "still far from what a country needs but it's not a one way street",
+   "medium.en": "still far from what a country needs but it's not a one way street"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "Back at Sunday lunch, Maya finally answers.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 2.02,
+  "heard": {
+   "large-v3": "back at sunday lunch maya finally answers",
+   "medium.en": "back at sunday lunch maya finally answers"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "Not yet, Mum.",
+  "dur": 1.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "not yet mum",
+   "medium.en": "not yet mum"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "Her mum hears no. That's not what she said.",
+  "dur": 2.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "her mum hears no that's not what she said",
+   "medium.en": "her mum hears no that's not what she said"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "She said not yet. And for most of her generation, not yet means: when the boxes are ticked.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "she said not yet and for most of her generation not yet means when the boxes are ticked",
+   "medium.en": "she said not yet and for most of her generation not yet means when the boxes are ticked"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "A home. A job that won't vanish. A future that feels like it will still be there.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": true,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "a home a job that won't vanish a future that feels like it will still be there",
+   "medium.en": "a home a job that won't vanish a future that feels like it will still be there"
+  },
+  "ok": false
+ },
+ {
+  "id": "h6",
+  "text": "So next time someone calls Gen Zee selfish for not having kids, show them the checklist.",
+  "dur": 5.2,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "so next time someone calls gen z selfish for not having kids show them the checklist",
+   "medium.en": "so next time someone calls gen z selfish for not having kids show them the checklist"
+  },
+  "ok": false
+ },
+ {
+  "id": "h7",
+  "text": "They're not refusing to have families. They're waiting for a world that makes room for one.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "they're not refusing to have families they're waiting for a world that makes room for one",
+   "medium.en": "they're not refusing to have families they're waiting for a world that makes room for one"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7b",
+  "text": "That evening, Maya opens the door to the little room again. She switches on the light.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "that evening maya opens the door to the little room again she switches on the light",
+   "medium.en": "that evening maya opens the door to the little room again she switches on the light"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7c",
+  "text": "It's still empty. But she doesn't close the door this time.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "it's still empty but she doesn't close the door this time",
+   "medium.en": "it's still empty but she doesn't close the door this time"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8",
+  "text": "And tell us in the comments. What's the one box you're still waiting to tick?",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.63,
+  "heard": {
+   "large-v3": "and tell us in the comments what's the one box you're still waiting to tick",
+   "medium.en": "and tell us in the comments what's the one box you're still waiting to tick"
+  },
+  "ok": true
+ }
+]
