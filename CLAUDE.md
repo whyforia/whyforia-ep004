@@ -10,7 +10,9 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Mod de lucru (proprietarul, 12:45) | se lucrează continuu, dar **cu aprobarea lui după fiecare etapă** |
 | Research de subiect | `research/ep004-topic.md` (citirea 1; citirea 2 a vitezei programată 16:45) |
 | Fapte și surse | `research/ep004-facts.md` (S1–S12, prima trecere 10 dec 2026) |
-| Titlu propus | Why Gen Z Isn't Having Kids (It's Not Selfishness) — de aprobat |
+| Titlu (aprobat de proprietar, 12:58) | **Why Gen Z Isn't Having Kids (It's Not Selfishness)** |
+| Script | `episodes/004-gen-z-kids.md` (v3: draft → fapte + lungime → retenție + regulile canalului) ← `sound/ep004/ep004_lines.json` |
+| Plan vizual | `plans/ep004-visual.md` (camera mică, prânzul de duminică, lista de bifat, șervețelul; 8 scene-cheie) |
 | Thumbnail | **T3 „MAYBE NEVER?”** (ales de proprietar, 10 dec 2026, 12:55): camera de copil goală, Dan și Maya; **Maya fără nimic pe cap, părul vizibil** (coadă castanie, `hair_style="pony"`) — regulă pentru personajele feminine |
 | Personaje | Dan și Maya din ep. 002 (kit02) |
 
@@ -19,3 +21,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 |---|---|
 | 2026-12-10 | Repo pornit (era gol); kit02/kit27/engine din `whyforia-core`; research de subiect copiat; fișa de fapte (CDC 2025, Pew 2024/2025, UNFPA 2025 și 2026, LendingTree 2026, Ivanova & Balbo 2024, Gallup Gen Z AI 2026, Pew AI 2025); 4 schițe de thumbnail. **Etapa 1 trimisă proprietarului spre aprobare** |
 | 2026-12-10 | **Thumbnail ales: T3 „MAYBE NEVER?”** (12:55); Maya refăcută cu părul vizibil (coadă castanie), fără nimic pe cap |
+| 2026-12-10 | Titlul aprobat (12:58). Regulile din videoul YouTube Insider („variety content”) adoptate pentru toate episoadele (13:02, `whyforia-core`): ancoră, format de show, personaje fixe Dan și Maya, formula de script, testul „100 de canale”, un experiment pe episod. Descrierea canalului actualizată cu fraza-misiune. Script v3 (95 de replici, ~1.300 de cuvinte) + plan vizual; LanguageTool en-GB: 2 corecturi reale (a8/a9, b8b), restul alarme false. **Etapa 2 trimisă proprietarului spre aprobare** |

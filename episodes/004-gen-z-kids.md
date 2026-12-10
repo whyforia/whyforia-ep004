@@ -20,8 +20,8 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **a5** And the explanation you'll hear is simple. Young people are selfish.
 - **a6** They want travel, brunch and freedom. Not nappies and sleepless nights.
 - **a7** But when you actually ask them, most of them still want kids.
-- **a8** So why aren't they having them? In the next ten minutes: the price, the checklist, the fear,
-- **a9** and one new fear that no survey has measured yet.
+- **a8** So why aren't they having them?
+- **a9** In the next ten minutes: the price, the checklist, the fear, and one new fear that no survey has measured yet.
 - **a10** Let's start with what they actually want.
 
 ## 1. They want them
@@ -34,7 +34,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **b6** And the number one reason to have them wasn't duty, or the economy, or the government asking.
 - **b7** Eight in ten said joy.
 - **b8** Even among people aged thirty-five to thirty-nine with no children yet, most still want to be parents.
-- **b8b** What's changing is the timing, and the number. Among Americans under fifty without kids, the share who say they probably never will rose from under four in ten to almost half in five years.
+- **b8b** What's changing is the timing, and the number. Among Americans under fifty without kids, the share who say they'll probably never have them rose from under four in ten to almost half in five years.
 - **b9** And the plans are shrinking. A decade ago, young Americans planned on about two point three kids.
 - **b10** Now it's one point eight. Fewer kids, later. Not none.
 - **b11** That's not a generation that stopped wanting. That's a generation that's waiting.
