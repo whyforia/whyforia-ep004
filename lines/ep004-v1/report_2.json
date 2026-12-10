@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a1",
+    "text": "Sunday lunch. Maya's mum puts down the potatoes and asks the question.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Sunday lunch.  Maya's mum puts down the potatoes and asks the question.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "a9",
+    "text": "In the next ten minutes: the price, the checklist, the fear, and one new fear that no survey has measured yet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.952,
+        "heard": "In the next 10 minutes, the price, the checklist, the fear, and one new fear that no survey has measured yet.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Eight in ten said joy.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.6,
+        "heard": "8 in 10 said Joy.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.6,
+        "heard": "8 in 10 said Joy.",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 1.93,
+        "words_heard": 0.6,
+        "heard": "8 in 10 said Joy",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "That's before college.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "That's before college.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "In the UN's newest survey, seven in ten named money and housing as a real barrier.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 0.875,
+        "heard": "In the UN's newest survey, 7 in 10 named money and housing as a real barrier.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "d6b",
+    "text": "And remember box number five. In our dating video, we saw how hard it has become just to find the partner.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.67,
+        "words_heard": 0.952,
+        "heard": "And remember box number five. In our dating video, we saw how hard it has become just to find a partner.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "Do you believe the world your child grows up in will be okay?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Do you believe the world your child grows up in will be okay?",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "The ones who believed the next generation would have it worse were less likely to become parents.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "The ones who believed the next generation would have it worse were less likely to become parents.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "Gallup asked Gen Zee how AI makes them feel. Four in ten said anxious.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.714,
+        "heard": "Gallop asked Gen Z how AI makes them feel.  4 in 10, said anxious.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.714,
+        "heard": "Gallop asked Gen Z how AI makes them feel.  4 in 10 said anxious.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.714,
+        "heard": "Gallop asked Gen Z how AI makes them feel.  4 in 10 said anxious.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "text": "Nobody knows. And a future nobody can picture is exactly the kind of future that makes people wait.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "Nobody knows, and a future nobody can picture is exactly the kind of future that makes people wait.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "After two years of more weddings, it's rising again, as of the date this video was made.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "After two years of more weddings, it's rising again, as of the date this video was made.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "So next time someone calls Gen Zee selfish for not having kids, show them the checklist.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 0.938,
+        "heard": "So next time someone calls Gen Z selfish for not having kids, show them the checklist.",
+        "gen_s": 4.1
+      }
+    ]
+  }
+]
