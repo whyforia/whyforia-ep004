@@ -81,7 +81,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **e4** Among Americans under fifty who don't plan to have kids, almost four in ten named the state of the world.
 - **e5** About one in four named the climate.
 - **e5b** In a study of ten thousand young people across ten countries, almost four in ten said climate change made them hesitant to have children.
-- **e5c** Three in four agreed with one simple sentence. The future is frightening.
+- **e5c** Three out of four agreed with one simple sentence. The future is frightening.
 - **e6** You could say that's just talk. People say all sorts of things in surveys.
 - **e7** So researchers in the Netherlands followed people for years, to see who actually had a child.
 - **e8** The ones who believed the next generation would have it worse were less likely to become parents.
