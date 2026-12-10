@@ -1,0 +1,751 @@
+1
+00:00:01,600 --> 00:00:04,120
+İçinde kimsenin uyumadığı bir beşik olan küçük bir oda.
+
+2
+00:00:04,920 --> 00:00:07,861
+Dan ve Maya kapıda duruyor ve içeri girmiyor.
+
+3
+00:00:08,246 --> 00:00:11,422
+Nedenini anlamak için geçen pazara dönmek gerekiyor.
+
+4
+00:00:12,291 --> 00:00:13,291
+Pazar öğle yemeği.
+
+5
+00:00:14,031 --> 00:00:17,325
+Maya'nın annesi patatesleri masaya koyuyor ve o soruyu soruyor.
+
+6
+00:00:17,401 --> 00:00:18,221
+Eee.
+
+7
+00:00:18,241 --> 00:00:20,594
+Bana ne zaman bir torun vereceksiniz?
+
+8
+00:00:20,710 --> 00:00:22,063
+Dan tabağına bakıyor.
+
+9
+00:00:22,430 --> 00:00:24,254
+Maya gülüyor, biraz fazla yüksek sesle.
+
+10
+00:00:24,550 --> 00:00:25,550
+Kimse cevap vermiyor.
+
+11
+00:00:26,486 --> 00:00:29,166
+Bu sessizlik milyonlarca masada yaşanıyor.
+
+12
+00:00:29,206 --> 00:00:31,912
+ABD'de doğum oranı az önce tarihin en düşük seviyesine indi.
+
+13
+00:00:32,432 --> 00:00:34,552
+Ve duyacağınız açıklama basit.
+
+14
+00:00:34,592 --> 00:00:36,063
+Gençler bencil.
+
+15
+00:00:36,336 --> 00:00:38,512
+Seyahat, brunch ve özgürlük istiyorlar.
+
+16
+00:00:38,876 --> 00:00:40,817
+Bez ve uykusuz geceler değil.
+
+17
+00:00:41,235 --> 00:00:44,823
+Ama onlara gerçekten sorduğunuzda, çoğu hâlâ çocuk istiyor.
+
+18
+00:00:45,142 --> 00:00:46,966
+Peki neden çocuk yapmıyorlar?
+
+19
+00:00:47,103 --> 00:00:49,805
+Önümüzdeki 10 dakikada: bedel, kontrol listesi,
+
+20
+00:00:49,825 --> 00:00:53,296
+korku ve henüz hiçbir anketin ölçmediği yeni bir korku.
+
+21
+00:00:54,110 --> 00:00:56,522
+Önce gerçekte ne istediklerinden başlayalım.
+
+22
+00:00:57,181 --> 00:01:01,941
+Pew Research, 18-34 yaş arası çocuksuz Amerikalılara basit bir soru sordu.
+
+23
+00:01:02,916 --> 00:01:04,387
+Bir gün çocuk ister misin?
+
+24
+00:01:04,576 --> 00:01:05,752
+Yaklaşık yarısı evet dedi.
+
+25
+00:01:06,256 --> 00:01:08,315
+Onda üçü emin olmadığını söyledi.
+
+26
+00:01:08,442 --> 00:01:10,736
+Sadece beşte biri kadarı net bir hayır dedi.
+
+27
+00:01:11,500 --> 00:01:11,920
+Ve işte bir sürpriz.
+
+28
+00:01:11,940 --> 00:01:11,920
+Genç erkekler genç kadınlardan daha sık evet dedi.
+
+29
+00:01:11,940 --> 00:01:12,940
+%57'ye karşı %45.
+
+30
+00:01:18,662 --> 00:01:20,486
+Birleşmiş Milletler daha büyük düşündü.
+
+31
+00:01:20,702 --> 00:01:23,526
+73 ülkede 100.000'den fazla genç yetişkin.
+
+32
+00:01:24,436 --> 00:01:26,848
+Neredeyse her yerde ideal iki çocuktu.
+
+33
+00:01:27,199 --> 00:01:29,607
+Ve çocuk sahibi olmanın bir numaralı nedeni görev değildi,
+
+34
+00:01:29,627 --> 00:01:32,039
+ne ekonomi ne de devletin istemesi.
+
+35
+00:01:32,545 --> 00:01:33,839
+Onda sekizi şöyle dedi: mutluluk.
+
+36
+00:01:34,774 --> 00:01:38,062
+Henüz çocuğu olmayan 35-39 yaş arasındakilerde bile
+
+37
+00:01:38,082 --> 00:01:39,954
+çoğu hâlâ ebeveyn olmak istiyor.
+
+38
+00:01:41,009 --> 00:01:43,715
+Değişen şey zamanlama ve sayı.
+
+39
+00:01:44,109 --> 00:01:45,947
+50 yaş altı çocuksuz Amerikalılar arasında
+
+40
+00:01:45,967 --> 00:01:48,662
+muhtemelen hiç çocuk sahibi olmayacağını söyleyenlerin oranı
+
+41
+00:01:48,682 --> 00:01:51,741
+beş yılda onda dörtten azdan neredeyse yarıya çıktı.
+
+42
+00:01:52,173 --> 00:01:53,820
+Ve planlar küçülüyor.
+
+43
+00:01:54,413 --> 00:01:57,707
+On yıl önce genç Amerikalılar yaklaşık 2,3 çocuk planlıyordu.
+
+44
+00:01:58,602 --> 00:02:00,342
+Şimdi 1,8.
+
+45
+00:02:00,362 --> 00:02:01,942
+Daha az çocuk, daha geç.
+
+46
+00:02:01,962 --> 00:02:02,962
+Hiç değil.
+
+47
+00:02:03,196 --> 00:02:05,456
+Bu, istemeyi bırakmış bir kuşak değil.
+
+48
+00:02:05,496 --> 00:02:07,437
+Bekleyen bir kuşak.
+
+49
+00:02:07,744 --> 00:02:09,744
+Soru şu: neyi bekliyor?
+
+50
+00:02:10,996 --> 00:02:12,172
+Faturayla başlayalım.
+
+51
+00:02:13,156 --> 00:02:16,862
+ABD'de bir çocuğu 18 yaşına kadar büyütmek artık 300.000 $'dan fazla tutuyor.
+
+52
+00:02:17,863 --> 00:02:19,157
+Üniversite hariç.
+
+53
+00:02:19,709 --> 00:02:22,969
+Sadece bir bebeğin kreşi yılda yaklaşık 17.000 $.
+
+54
+00:02:23,854 --> 00:02:26,709
+Ve toplam sadece iki yılda dörtte bir arttı.
+
+55
+00:02:26,749 --> 00:02:27,208
+Ortalamada
+
+56
+00:02:27,228 --> 00:02:31,258
+küçük çocuk sahibi ebeveynler gelirlerinin beşte birinden fazlasını onlara harcıyor.
+
+57
+00:02:31,298 --> 00:02:33,533
+Dan ve Maya hesabı bir peçetede yapıyor.
+
+58
+00:02:33,838 --> 00:02:34,698
+Kira.
+
+59
+00:02:34,718 --> 00:02:35,718
+Öğrenim kredisi.
+
+60
+00:02:35,918 --> 00:02:36,918
+İki maaş.
+
+61
+00:02:37,038 --> 00:02:38,038
+Bir araba.
+
+62
+00:02:38,205 --> 00:02:39,970
+Sonra bebek sütununu ekliyorlar.
+
+63
+00:02:40,239 --> 00:02:41,945
+Peçetede yer kalmıyor.
+
+64
+00:02:42,736 --> 00:02:44,148
+Ve onlar istisna değil.
+
+65
+00:02:44,276 --> 00:02:48,688
+BM'nin 14 ülkedeki önceki bir anketinde en büyük engel istek değildi.
+
+66
+00:02:49,225 --> 00:02:50,225
+Paraydı.
+
+67
+00:02:50,585 --> 00:02:54,642
+Onda dörde yakını, maliyetin istedikleri aileyi kurmalarını engelleyeceğini söyledi.
+
+68
+00:02:54,682 --> 00:02:59,506
+BM'nin en yeni anketinde onda yedisi parayı ve konutu gerçek bir engel olarak gösterdi.
+
+69
+00:02:59,957 --> 00:03:02,192
+Bu da bizi ikinci soruna getiriyor.
+
+70
+00:03:02,437 --> 00:03:04,319
+Bebek nerede uyuyacak?
+
+71
+00:03:05,284 --> 00:03:06,864
+Dan ve Maya iki yatak odalı bir daire görmeye gidiyor.
+
+72
+00:03:06,884 --> 00:03:09,644
+Emlakçı ikinci odaya "şirin" diyor.
+
+73
+00:03:10,880 --> 00:03:13,115
+Kapı açık kalırsa bir beşik sığıyor.
+
+74
+00:03:13,440 --> 00:03:15,440
+Kira, maaşlarının neredeyse yarısı.
+
+75
+00:03:15,722 --> 00:03:20,129
+Gençlere çocuktan önce neye ihtiyaçları olduğunu sorun, daha büyük bir televizyon demiyorlar.
+
+76
+00:03:20,169 --> 00:03:21,698
+Size bir kontrol listesi veriyorlar.
+
+77
+00:03:21,864 --> 00:03:25,764
+BM anketinde: finansal güvence, %88.
+
+78
+00:03:25,784 --> 00:03:27,844
+İstikrarlı bir iş, %87.
+
+79
+00:03:27,864 --> 00:03:29,688
+Duygusal olarak hazır hissetmek, %85.
+
+80
+00:03:30,108 --> 00:03:31,848
+Sonra ikinci odası olan bir ev.
+
+81
+00:03:31,888 --> 00:03:33,123
+Güvendikleri bir partner.
+
+82
+00:03:33,528 --> 00:03:35,057
+Karşılayabilecekleri bir çocuk bakımı.
+
+83
+00:03:35,231 --> 00:03:36,937
+Ve beş numaralı kutuyu hatırlayın.
+
+84
+00:03:37,251 --> 00:03:41,722
+Flört videomuzda sadece bir partner bulmanın ne kadar zorlaştığını görmüştük.
+
+85
+00:03:42,092 --> 00:03:43,680
+Bu kutuların hiçbiri yeni değil.
+
+86
+00:03:43,952 --> 00:03:46,658
+Yeni olan, her birini işaretlemenin ne kadar sürdüğü.
+
+87
+00:03:46,725 --> 00:03:50,431
+1970'te ortalama Amerikalı anne ilk çocuğunu 21 yaşında doğuruyordu.
+
+88
+00:03:51,238 --> 00:03:52,638
+Şimdi 27,5.
+
+89
+00:03:53,218 --> 00:03:55,198
+Büyük şehirlerde 28,5.
+
+90
+00:03:56,136 --> 00:03:57,430
+Ve geçen yıla bakın.
+
+91
+00:03:57,736 --> 00:03:59,856
+Yirmili yaşlardaki kadınlarda doğumlar azaldı.
+
+92
+00:03:59,896 --> 00:04:02,543
+Ama otuzlu yaşların başındakilerde arttı.
+
+93
+00:04:02,742 --> 00:04:04,222
+Hayır demediler.
+
+94
+00:04:04,262 --> 00:04:05,262
+Daha sonra dediler.
+
+95
+00:04:05,971 --> 00:04:09,147
+"Daha sonra"nın sorunu, her zaman gelmemesi.
+
+96
+00:04:09,285 --> 00:04:12,461
+Ve listedeki bir sonraki kutunun parayla hiç ilgisi yok.
+
+97
+00:04:13,024 --> 00:04:16,335
+Çocuğunun büyüyeceği dünyanın iyi olacağına inanıyor musun?
+
+98
+00:04:16,375 --> 00:04:17,135
+İklim.
+
+99
+00:04:17,155 --> 00:04:18,075
+Savaşlar.
+
+100
+00:04:18,115 --> 00:04:19,035
+Salgınlar.
+
+101
+00:04:19,075 --> 00:04:20,428
+Hep artan fiyatlar.
+
+102
+00:04:20,882 --> 00:04:22,666
+BM'nin 14 ülkedeki anketinde
+
+103
+00:04:22,686 --> 00:04:27,098
+yaklaşık beşte biri, gelecek kaygısının ailesini küçülteceğini söyledi.
+
+104
+00:04:27,258 --> 00:04:29,925
+Çocuk planlamayan 50 yaş altı Amerikalılar arasında
+
+105
+00:04:29,945 --> 00:04:32,769
+onda dörde yakını dünyanın durumunu gösterdi.
+
+106
+00:04:33,196 --> 00:04:35,314
+Yaklaşık dörtte biri iklimi gösterdi.
+
+107
+00:04:35,627 --> 00:04:38,152
+10 ülkeden 10.000 genç üzerinde yapılan bir çalışmada
+
+108
+00:04:38,172 --> 00:04:42,584
+onda dörde yakını, iklim değişikliğinin onları çocuk konusunda tereddüde düşürdüğünü söyledi.
+
+109
+00:04:42,677 --> 00:04:45,618
+Dörtte üçü basit bir cümleye katıldı.
+
+110
+00:04:45,777 --> 00:04:47,306
+Gelecek korkutucu.
+
+111
+00:04:47,607 --> 00:04:49,347
+Bunun sadece laf olduğunu söyleyebilirsiniz.
+
+112
+00:04:49,387 --> 00:04:51,858
+İnsanlar anketlerde her şeyi söyler.
+
+113
+00:04:52,176 --> 00:04:54,999
+Bu yüzden Hollanda'daki araştırmacılar insanları yıllarca takip etti,
+
+114
+00:04:55,019 --> 00:04:56,901
+kimin gerçekten çocuk sahibi olduğunu görmek için.
+
+115
+00:04:57,486 --> 00:04:59,375
+Bir sonraki kuşağın daha kötü
+
+116
+00:04:59,395 --> 00:05:02,277
+yaşayacağına inananların ebeveyn olma ihtimali daha düşüktü.
+
+117
+00:05:02,440 --> 00:05:05,802
+Kendi paraları ve kendi işleri hesaba katıldıktan sonra bile.
+
+118
+00:05:05,842 --> 00:05:07,842
+Sadece yarına dair daha karanlık bir tablo.
+
+119
+00:05:08,308 --> 00:05:10,068
+Korku kafada kalmıyor.
+
+120
+00:05:10,108 --> 00:05:12,049
+Doğum rakamlarına yansıyor.
+
+121
+00:05:13,056 --> 00:05:16,157
+Ve şimdi, ebeveynlerinin hiç düşünmek zorunda kalmadığı bir korku var.
+
+122
+00:05:16,197 --> 00:05:17,903
+Önce dürüst kısım.
+
+123
+00:05:18,017 --> 00:05:20,841
+Hiçbir büyük anket bu soruyu henüz tam olarak sormadı.
+
+124
+00:05:21,302 --> 00:05:23,537
+Yapay zekâ seni çocuk için beklemeye itiyor mu?
+
+125
+00:05:24,108 --> 00:05:25,755
+Ama bildiklerimize bakın.
+
+126
+00:05:26,098 --> 00:05:28,569
+Gallup, Z kuşağına yapay zekânın onlara ne hissettirdiğini sordu.
+
+127
+00:05:28,978 --> 00:05:30,449
+Onda dördü kaygılı dedi.
+
+128
+00:05:31,163 --> 00:05:33,339
+Heyecan beşte bir civarına düştü.
+
+129
+00:05:33,943 --> 00:05:36,119
+Öfke arttı, onda üç civarına çıktı.
+
+130
+00:05:36,672 --> 00:05:38,352
+Ve mesele sadece gençler değil.
+
+131
+00:05:38,372 --> 00:05:42,572
+Amerikalıların yarısı artık yapay zekânın onları heyecanlandırdığından çok endişelendirdiğini söylüyor.
+
+132
+00:05:42,592 --> 00:05:44,357
+2021'de bu oran üçte bir civarındaydı.
+
+133
+00:05:44,951 --> 00:05:47,056
+30 yaş altı Amerikalıların çoğu, yapay zekânın insanları
+
+134
+00:05:47,076 --> 00:05:49,605
+gerçek ilişkiler kurmakta daha kötü yapacağını düşünüyor.
+
+135
+00:05:50,183 --> 00:05:51,771
+Ve kontrol listesini hatırlayın.
+
+136
+00:05:52,103 --> 00:05:53,985
+İki numaralı kutu istikrarlı bir işti.
+
+137
+00:05:54,436 --> 00:05:57,142
+Son videomuzda yapay zekânın ilk nereyi vurduğunu görmüştük.
+
+138
+00:05:57,216 --> 00:05:58,216
+İlk işi.
+
+139
+00:05:58,436 --> 00:06:00,201
+Merdivenin en alt basamağını.
+
+140
+00:06:00,370 --> 00:06:04,958
+İlk basamak sallanıyorsa, üstüne kurduğun her şey de sallanır.
+
+141
+00:06:05,050 --> 00:06:06,050
+Bir ev.
+
+142
+00:06:06,090 --> 00:06:07,010
+Bir konut kredisi.
+
+143
+00:06:07,050 --> 00:06:08,050
+Bir aile.
+
+144
+00:06:08,498 --> 00:06:10,910
+Ve bir gece geç saatte Dan bunu yüksek sesle söylüyor.
+
+145
+00:06:11,958 --> 00:06:15,899
+Bir makine beş yıl içinde işimi yapabiliyorsa, bir çocuğa ne söz verebilirim?
+
+146
+00:06:16,243 --> 00:06:18,478
+Maya da altta yatan soruyu soruyor.
+
+147
+00:06:18,883 --> 00:06:20,765
+Çocuğumuz hangi işi yapacak ki?
+
+148
+00:06:21,293 --> 00:06:22,293
+Kimse bilmiyor.
+
+149
+00:06:22,433 --> 00:06:27,433
+Ve kimsenin hayal edemediği bir gelecek, tam da insanları bekleten türden bir gelecek.
+
+150
+00:06:27,767 --> 00:06:30,355
+Ama adil olmak gerekirse, hikâyenin tamamı bu değil.
+
+151
+00:06:30,585 --> 00:06:32,879
+Bazı insanlar sadece çocuk istemiyor.
+
+152
+00:06:33,385 --> 00:06:37,385
+Çocuk planlamayan 50 yaş altı Amerikalılar arasında en büyük neden buydu.
+
+153
+00:06:37,529 --> 00:06:39,049
+Ve bu da bencillik değil.
+
+154
+00:06:39,089 --> 00:06:40,089
+Bir seçim.
+
+155
+00:06:40,189 --> 00:06:41,189
+Gerçek bir seçim.
+
+156
+00:06:41,763 --> 00:06:44,343
+Doğumlar neredeyse 20 yıldır düşüyor.
+
+157
+00:06:44,383 --> 00:06:47,442
+Z kuşağı herhangi bir şeye karar verecek yaşa gelmeden çok önce.
+
+158
+00:06:47,639 --> 00:06:52,227
+Düşüşün bir kısmı ergen gebeliklerinden geliyor; bunlar 2007'den beri %70'ten fazla azaldı.
+
+159
+00:06:53,202 --> 00:06:55,437
+Çoğu insan buna iyi haber der.
+
+160
+00:06:55,708 --> 00:06:57,061
+Ve gidişat değişebilir.
+
+161
+00:06:57,688 --> 00:07:00,403
+Güney Kore dünyanın en düşük doğum oranına sahipti.
+
+162
+00:07:00,443 --> 00:07:02,945
+Evliliklerin arttığı iki yılın ardından yeniden yükseliyor,
+
+163
+00:07:02,965 --> 00:07:05,024
+bu videonun yapıldığı tarih itibarıyla.
+
+164
+00:07:05,538 --> 00:07:10,918
+2023'te kadın başına 0,72 çocuktan geçen yıl 0,8'e.
+
+165
+00:07:11,756 --> 00:07:13,874
+Bir ülkenin ihtiyacından hâlâ uzak.
+
+166
+00:07:14,096 --> 00:07:15,861
+Ama tek yönlü bir yol değil.
+
+167
+00:07:16,119 --> 00:07:17,825
+BM bile bunu böyle söylüyor.
+
+168
+00:07:18,139 --> 00:07:20,999
+Asıl kriz insanların çocuk istememesi değil.
+
+169
+00:07:21,039 --> 00:07:24,098
+Bu kadar çok insanın istediği aileyi kuramaması.
+
+170
+00:07:24,553 --> 00:07:27,082
+Pazar yemeğine dönersek, Maya sonunda cevap veriyor.
+
+171
+00:07:27,842 --> 00:07:28,842
+Henüz değil, anne.
+
+172
+00:07:29,594 --> 00:07:30,594
+Annesi "hayır" duyuyor.
+
+173
+00:07:31,114 --> 00:07:32,585
+Söylediği bu değildi.
+
+174
+00:07:32,967 --> 00:07:33,967
+"Henüz değil" dedi.
+
+175
+00:07:34,227 --> 00:07:38,521
+Ve kuşağının çoğu için "henüz değil" şu demek: kutular işaretlendiğinde.
+
+176
+00:07:38,842 --> 00:07:39,722
+Bir ev.
+
+177
+00:07:39,742 --> 00:07:41,154
+Kaybolmayacak bir iş.
+
+178
+00:07:41,382 --> 00:07:44,206
+Hâlâ orada olacakmış gibi hissettiren bir gelecek.
+
+179
+00:07:44,267 --> 00:07:47,448
+Yani bir dahaki sefere biri Z kuşağına çocuk yapmadığı için bencil dediğinde,
+
+180
+00:07:47,468 --> 00:07:48,880
+ona kontrol listesini gösterin.
+
+181
+00:07:49,734 --> 00:07:51,694
+Aile kurmayı reddetmiyorlar.
+
+182
+00:07:51,734 --> 00:07:54,707
+Bir aileye yer açacak bir dünyayı bekliyorlar.
+
+183
+00:07:54,747 --> 00:07:58,047
+O akşam Maya küçük odanın kapısını yeniden açıyor.
+
+184
+00:07:58,087 --> 00:07:59,616
+Işığı yakıyor.
+
+185
+00:07:59,885 --> 00:08:00,885
+Oda hâlâ boş.
+
+186
+00:08:01,145 --> 00:08:03,557
+Ama bu sefer kapıyı kapatmıyor.
+
+187
+00:08:04,121 --> 00:08:05,721
+Ve yorumlarda bize söyleyin.
+
+188
+00:08:05,761 --> 00:08:08,585
+Hâlâ işaretlemeyi beklediğiniz o tek kutu hangisi?

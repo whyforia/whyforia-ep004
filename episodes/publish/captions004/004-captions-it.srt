@@ -1,0 +1,751 @@
+1
+00:00:01,600 --> 00:00:04,120
+Una stanzetta con una culla in cui non dorme nessuno.
+
+2
+00:00:04,920 --> 00:00:07,861
+Dan e Maya restano sulla porta e non entrano.
+
+3
+00:00:08,246 --> 00:00:11,422
+Per capire perché, bisogna tornare a domenica scorsa.
+
+4
+00:00:12,291 --> 00:00:13,291
+Il pranzo della domenica.
+
+5
+00:00:14,031 --> 00:00:17,325
+La mamma di Maya posa le patate e fa la domanda.
+
+6
+00:00:17,401 --> 00:00:18,221
+Allora.
+
+7
+00:00:18,241 --> 00:00:20,594
+Quando mi fate un nipotino?
+
+8
+00:00:20,710 --> 00:00:22,063
+Dan guarda il piatto.
+
+9
+00:00:22,430 --> 00:00:24,254
+Maya ride, un po' troppo forte.
+
+10
+00:00:24,550 --> 00:00:25,550
+Nessuno risponde.
+
+11
+00:00:26,486 --> 00:00:29,166
+Quel silenzio c'è a milioni di tavole.
+
+12
+00:00:29,206 --> 00:00:31,912
+La natalità negli Stati Uniti ha appena toccato il minimo storico.
+
+13
+00:00:32,432 --> 00:00:34,552
+E la spiegazione che sentirai è semplice.
+
+14
+00:00:34,592 --> 00:00:36,063
+I giovani sono egoisti.
+
+15
+00:00:36,336 --> 00:00:38,512
+Vogliono viaggi, brunch e libertà.
+
+16
+00:00:38,876 --> 00:00:40,817
+Non pannolini e notti in bianco.
+
+17
+00:00:41,235 --> 00:00:44,823
+Ma quando glielo chiedi davvero, quasi tutti vogliono ancora figli.
+
+18
+00:00:45,142 --> 00:00:46,966
+E allora perché non li fanno?
+
+19
+00:00:47,103 --> 00:00:49,805
+Nei prossimi 10 minuti: il prezzo, la lista,
+
+20
+00:00:49,825 --> 00:00:53,296
+la paura e una paura nuova che nessun sondaggio ha ancora misurato.
+
+21
+00:00:54,110 --> 00:00:56,522
+Partiamo da quello che vogliono davvero.
+
+22
+00:00:57,181 --> 00:01:01,941
+Pew Research ha fatto una domanda semplice agli americani tra 18 e 34 anni senza figli.
+
+23
+00:01:02,916 --> 00:01:04,387
+Vuoi dei figli un giorno?
+
+24
+00:01:04,576 --> 00:01:05,752
+Circa la metà ha detto sì.
+
+25
+00:01:06,256 --> 00:01:08,315
+Tre su dieci hanno detto che non sono sicuri.
+
+26
+00:01:08,442 --> 00:01:10,736
+Solo circa uno su cinque ha detto un no netto.
+
+27
+00:01:11,500 --> 00:01:11,920
+Ed ecco una sorpresa.
+
+28
+00:01:11,940 --> 00:01:11,920
+I ragazzi hanno detto sì più spesso delle ragazze.
+
+29
+00:01:11,940 --> 00:01:12,940
+57%, contro 45%.
+
+30
+00:01:18,662 --> 00:01:20,486
+Le Nazioni Unite sono andate oltre.
+
+31
+00:01:20,702 --> 00:01:23,526
+Più di 100.000 giovani adulti, in 73 paesi.
+
+32
+00:01:24,436 --> 00:01:26,848
+Due figli erano l'ideale quasi ovunque.
+
+33
+00:01:27,199 --> 00:01:29,607
+E il motivo numero uno per averli non era il dovere,
+
+34
+00:01:29,627 --> 00:01:32,039
+né l'economia, né lo Stato che lo chiede.
+
+35
+00:01:32,545 --> 00:01:33,839
+Otto su dieci hanno detto: la gioia.
+
+36
+00:01:34,774 --> 00:01:38,062
+Anche tra chi ha 35-39 anni e non ha ancora figli,
+
+37
+00:01:38,082 --> 00:01:39,954
+la maggior parte vuole ancora diventare genitore.
+
+38
+00:01:41,009 --> 00:01:43,715
+Cambiano i tempi, e il numero.
+
+39
+00:01:44,109 --> 00:01:45,947
+Tra gli americani sotto i 50 anni senza figli,
+
+40
+00:01:45,967 --> 00:01:48,662
+la quota di chi dice che probabilmente non ne avrà mai è salita
+
+41
+00:01:48,682 --> 00:01:51,741
+da meno di quattro su dieci a quasi la metà in cinque anni.
+
+42
+00:01:52,173 --> 00:01:53,820
+E i progetti si restringono.
+
+43
+00:01:54,413 --> 00:01:57,707
+Dieci anni fa, i giovani americani pensavano a circa 2,3 figli.
+
+44
+00:01:58,602 --> 00:02:00,342
+Ora sono 1,8.
+
+45
+00:02:00,362 --> 00:02:01,942
+Meno figli, più tardi.
+
+46
+00:02:01,962 --> 00:02:02,962
+Non nessuno.
+
+47
+00:02:03,196 --> 00:02:05,456
+Non è una generazione che ha smesso di volere.
+
+48
+00:02:05,496 --> 00:02:07,437
+È una generazione che aspetta.
+
+49
+00:02:07,744 --> 00:02:09,744
+La domanda è: aspetta cosa?
+
+50
+00:02:10,996 --> 00:02:12,172
+Partiamo dal conto.
+
+51
+00:02:13,156 --> 00:02:16,862
+Crescere un figlio in America fino a 18 anni costa ormai oltre 300.000 $.
+
+52
+00:02:17,863 --> 00:02:19,157
+E questo prima dell'università.
+
+53
+00:02:19,709 --> 00:02:22,969
+Solo il nido per un neonato costa circa 17.000 $ l'anno.
+
+54
+00:02:23,854 --> 00:02:26,709
+E il totale è salito di un quarto in appena due anni.
+
+55
+00:02:26,749 --> 00:02:27,208
+In media,
+
+56
+00:02:27,228 --> 00:02:31,258
+i genitori di bambini piccoli spendono per loro più di un quinto del reddito.
+
+57
+00:02:31,298 --> 00:02:33,533
+Dan e Maya fanno i conti su un tovagliolo.
+
+58
+00:02:33,838 --> 00:02:34,698
+L'affitto.
+
+59
+00:02:34,718 --> 00:02:35,718
+I prestiti per lo studio.
+
+60
+00:02:35,918 --> 00:02:36,918
+Due stipendi.
+
+61
+00:02:37,038 --> 00:02:38,038
+Una macchina.
+
+62
+00:02:38,205 --> 00:02:39,970
+Poi aggiungono la colonna del bambino.
+
+63
+00:02:40,239 --> 00:02:41,945
+Il tovagliolo finisce lo spazio.
+
+64
+00:02:42,736 --> 00:02:44,148
+E non sono un'eccezione.
+
+65
+00:02:44,276 --> 00:02:48,688
+In un sondaggio ONU precedente in 14 paesi, l'ostacolo principale non era il desiderio.
+
+66
+00:02:49,225 --> 00:02:50,225
+Erano i soldi.
+
+67
+00:02:50,585 --> 00:02:54,642
+Quasi quattro su dieci hanno detto che il costo li avrebbe tenuti lontani dalla famiglia che volevano.
+
+68
+00:02:54,682 --> 00:02:59,506
+Nel sondaggio ONU più recente, sette su dieci hanno indicato soldi e casa come vero ostacolo.
+
+69
+00:02:59,957 --> 00:03:02,192
+Il che ci porta al secondo problema.
+
+70
+00:03:02,437 --> 00:03:04,319
+Dove dormirebbe il bambino?
+
+71
+00:03:05,284 --> 00:03:06,864
+Dan e Maya vanno a vedere un appartamento con due camere.
+
+72
+00:03:06,884 --> 00:03:09,644
+L'agente chiama la seconda stanza "accogliente".
+
+73
+00:03:10,880 --> 00:03:13,115
+La culla ci sta, se la porta resta aperta.
+
+74
+00:03:13,440 --> 00:03:15,440
+L'affitto è quasi metà del loro stipendio.
+
+75
+00:03:15,722 --> 00:03:20,129
+Chiedi ai giovani cosa serve prima di un figlio e non ti diranno una TV più grande.
+
+76
+00:03:20,169 --> 00:03:21,698
+Ti daranno una lista.
+
+77
+00:03:21,864 --> 00:03:25,764
+Nel sondaggio ONU: sicurezza economica, 88%.
+
+78
+00:03:25,784 --> 00:03:27,844
+Un lavoro stabile, 87%.
+
+79
+00:03:27,864 --> 00:03:29,688
+Sentirsi pronti emotivamente, 85%.
+
+80
+00:03:30,108 --> 00:03:31,848
+Poi una casa con una seconda stanza.
+
+81
+00:03:31,888 --> 00:03:33,123
+Un partner di cui fidarsi.
+
+82
+00:03:33,528 --> 00:03:35,057
+Un nido che si possono permettere.
+
+83
+00:03:35,231 --> 00:03:36,937
+E ricorda la casella numero cinque.
+
+84
+00:03:37,251 --> 00:03:41,722
+Nel nostro video sugli appuntamenti abbiamo visto quanto è diventato difficile anche solo trovare qualcuno.
+
+85
+00:03:42,092 --> 00:03:43,680
+Nessuna di queste caselle è nuova.
+
+86
+00:03:43,952 --> 00:03:46,658
+Nuovo è quanto ci vuole a spuntarle.
+
+87
+00:03:46,725 --> 00:03:50,431
+Nel 1970, la madre americana media aveva il primo figlio a 21 anni.
+
+88
+00:03:51,238 --> 00:03:52,638
+Oggi a 27,5.
+
+89
+00:03:53,218 --> 00:03:55,198
+Nelle grandi città, a 28,5.
+
+90
+00:03:56,136 --> 00:03:57,430
+E guarda l'anno scorso.
+
+91
+00:03:57,736 --> 00:03:59,856
+Le nascite sono calate tra le donne sui vent'anni.
+
+92
+00:03:59,896 --> 00:04:02,543
+Ma sono salite tra quelle sui trent'anni appena compiuti.
+
+93
+00:04:02,742 --> 00:04:04,222
+Non è che hanno detto no.
+
+94
+00:04:04,262 --> 00:04:05,262
+Hanno detto più tardi.
+
+95
+00:04:05,971 --> 00:04:09,147
+Il problema del "più tardi" è che non sempre arriva.
+
+96
+00:04:09,285 --> 00:04:12,461
+E la prossima casella della lista non riguarda affatto i soldi.
+
+97
+00:04:13,024 --> 00:04:16,335
+Credi che il mondo in cui crescerà tuo figlio andrà bene?
+
+98
+00:04:16,375 --> 00:04:17,135
+Il clima.
+
+99
+00:04:17,155 --> 00:04:18,075
+Le guerre.
+
+100
+00:04:18,115 --> 00:04:19,035
+Le pandemie.
+
+101
+00:04:19,075 --> 00:04:20,428
+Prezzi che salgono e basta.
+
+102
+00:04:20,882 --> 00:04:22,666
+Nel sondaggio ONU in 14 paesi,
+
+103
+00:04:22,686 --> 00:04:27,098
+circa uno su cinque ha detto che la paura del futuro renderebbe più piccola la sua famiglia.
+
+104
+00:04:27,258 --> 00:04:29,925
+Tra gli americani sotto i 50 anni che non pensano di avere figli,
+
+105
+00:04:29,945 --> 00:04:32,769
+quasi quattro su dieci hanno indicato lo stato del mondo.
+
+106
+00:04:33,196 --> 00:04:35,314
+Circa uno su quattro ha indicato il clima.
+
+107
+00:04:35,627 --> 00:04:38,152
+In uno studio su 10.000 giovani di 10 paesi,
+
+108
+00:04:38,172 --> 00:04:42,584
+quasi quattro su dieci hanno detto che il cambiamento climatico li fa esitare ad avere figli.
+
+109
+00:04:42,677 --> 00:04:45,618
+Tre su quattro erano d'accordo con una frase semplice.
+
+110
+00:04:45,777 --> 00:04:47,306
+Il futuro fa paura.
+
+111
+00:04:47,607 --> 00:04:49,347
+Potresti dire che sono solo parole.
+
+112
+00:04:49,387 --> 00:04:51,858
+Nei sondaggi la gente dice di tutto.
+
+113
+00:04:52,176 --> 00:04:54,999
+Così alcuni ricercatori nei Paesi Bassi hanno seguito delle persone per anni,
+
+114
+00:04:55,019 --> 00:04:56,901
+per vedere chi ha davvero avuto un figlio.
+
+115
+00:04:57,486 --> 00:04:59,375
+Chi credeva che la generazione successiva
+
+116
+00:04:59,395 --> 00:05:02,277
+sarebbe stata peggio è diventato genitore meno spesso.
+
+117
+00:05:02,440 --> 00:05:05,802
+Anche tenendo conto dei propri soldi e del proprio lavoro.
+
+118
+00:05:05,842 --> 00:05:07,842
+Solo un'immagine più cupa del domani.
+
+119
+00:05:08,308 --> 00:05:10,068
+La paura non resta nella testa.
+
+120
+00:05:10,108 --> 00:05:12,049
+Si vede nei numeri delle nascite.
+
+121
+00:05:13,056 --> 00:05:16,157
+E ora c'è una paura a cui i loro genitori non hanno mai dovuto pensare.
+
+122
+00:05:16,197 --> 00:05:17,903
+Prima la parte onesta.
+
+123
+00:05:18,017 --> 00:05:20,841
+Nessun grande sondaggio ha ancora fatto questa domanda precisa.
+
+124
+00:05:21,302 --> 00:05:23,537
+L'IA ti fa venire voglia di aspettare ad avere figli?
+
+125
+00:05:24,108 --> 00:05:25,755
+Ma guarda cosa sappiamo.
+
+126
+00:05:26,098 --> 00:05:28,569
+Gallup ha chiesto alla Gen Z come li fa sentire l'IA.
+
+127
+00:05:28,978 --> 00:05:30,449
+Quattro su dieci hanno detto: ansiosi.
+
+128
+00:05:31,163 --> 00:05:33,339
+L'entusiasmo è sceso a circa uno su cinque.
+
+129
+00:05:33,943 --> 00:05:36,119
+La rabbia è salita, a circa tre su dieci.
+
+130
+00:05:36,672 --> 00:05:38,352
+E non riguarda solo i giovani.
+
+131
+00:05:38,372 --> 00:05:42,572
+Metà degli americani dice ora che l'IA li preoccupa più di quanto li entusiasmi.
+
+132
+00:05:42,592 --> 00:05:44,357
+Nel 2021 era circa un terzo.
+
+133
+00:05:44,951 --> 00:05:47,056
+La maggior parte degli americani sotto i 30 anni pensa che l'IA renderà
+
+134
+00:05:47,076 --> 00:05:49,605
+le persone peggiori nel costruire relazioni vere.
+
+135
+00:05:50,183 --> 00:05:51,771
+E ricorda la lista.
+
+136
+00:05:52,103 --> 00:05:53,985
+La casella numero due era un lavoro stabile.
+
+137
+00:05:54,436 --> 00:05:57,142
+Nel nostro ultimo video abbiamo visto dove colpisce prima l'IA.
+
+138
+00:05:57,216 --> 00:05:58,216
+Il primo lavoro.
+
+139
+00:05:58,436 --> 00:06:00,201
+Il gradino più basso della scala.
+
+140
+00:06:00,370 --> 00:06:04,958
+Se il primo gradino traballa, tutto quello che ci costruisci sopra traballa.
+
+141
+00:06:05,050 --> 00:06:06,050
+Una casa.
+
+142
+00:06:06,090 --> 00:06:07,010
+Un mutuo.
+
+143
+00:06:07,050 --> 00:06:08,050
+Una famiglia.
+
+144
+00:06:08,498 --> 00:06:10,910
+Così, una sera tardi, Dan lo dice ad alta voce.
+
+145
+00:06:11,958 --> 00:06:15,899
+Se una macchina può fare il mio lavoro tra cinque anni, cosa posso promettere a un figlio?
+
+146
+00:06:16,243 --> 00:06:18,478
+E Maya fa la domanda che c'è sotto.
+
+147
+00:06:18,883 --> 00:06:20,765
+Che lavoro farà nostro figlio?
+
+148
+00:06:21,293 --> 00:06:22,293
+Nessuno lo sa.
+
+149
+00:06:22,433 --> 00:06:27,433
+E un futuro che nessuno riesce a immaginare è proprio il tipo di futuro che fa aspettare.
+
+150
+00:06:27,767 --> 00:06:30,355
+Ora, per essere onesti, questa non è tutta la storia.
+
+151
+00:06:30,585 --> 00:06:32,879
+Alcune persone semplicemente non vogliono figli.
+
+152
+00:06:33,385 --> 00:06:37,385
+Tra gli americani sotto i 50 anni che non li pianificano, era il motivo principale.
+
+153
+00:06:37,529 --> 00:06:39,049
+E neanche questo è egoismo.
+
+154
+00:06:39,089 --> 00:06:40,089
+È una scelta.
+
+155
+00:06:40,189 --> 00:06:41,189
+Una vera.
+
+156
+00:06:41,763 --> 00:06:44,343
+Le nascite calano da quasi 20 anni.
+
+157
+00:06:44,383 --> 00:06:47,442
+Molto prima che la Gen Z avesse l'età per decidere qualcosa.
+
+158
+00:06:47,639 --> 00:06:52,227
+Parte del calo sono le gravidanze tra adolescenti, scese di oltre il 70% dal 2007.
+
+159
+00:06:53,202 --> 00:06:55,437
+Quasi tutti la chiamerebbero una buona notizia.
+
+160
+00:06:55,708 --> 00:06:57,061
+E la tendenza può invertirsi.
+
+161
+00:06:57,688 --> 00:07:00,403
+La Corea del Sud aveva la natalità più bassa del mondo.
+
+162
+00:07:00,443 --> 00:07:02,945
+Dopo due anni di più matrimoni, sta risalendo,
+
+163
+00:07:02,965 --> 00:07:05,024
+alla data in cui è stato fatto questo video.
+
+164
+00:07:05,538 --> 00:07:10,918
+Da 0,72 figli per donna nel 2023 a 0,8 l'anno scorso.
+
+165
+00:07:11,756 --> 00:07:13,874
+Ancora lontano da quello che serve a un paese.
+
+166
+00:07:14,096 --> 00:07:15,861
+Ma non è una strada a senso unico.
+
+167
+00:07:16,119 --> 00:07:17,825
+Perfino l'ONU lo dice così.
+
+168
+00:07:18,139 --> 00:07:20,999
+La vera crisi non è che la gente non vuole figli.
+
+169
+00:07:21,039 --> 00:07:24,098
+È che così tanti non possono avere la famiglia che vogliono.
+
+170
+00:07:24,553 --> 00:07:27,082
+Di nuovo al pranzo della domenica, Maya finalmente risponde.
+
+171
+00:07:27,842 --> 00:07:28,842
+Non ancora, mamma.
+
+172
+00:07:29,594 --> 00:07:30,594
+Sua madre sente "no".
+
+173
+00:07:31,114 --> 00:07:32,585
+Non è quello che ha detto.
+
+174
+00:07:32,967 --> 00:07:33,967
+Ha detto "non ancora".
+
+175
+00:07:34,227 --> 00:07:38,521
+E per gran parte della sua generazione, "non ancora" vuol dire: quando le caselle saranno spuntate.
+
+176
+00:07:38,842 --> 00:07:39,722
+Una casa.
+
+177
+00:07:39,742 --> 00:07:41,154
+Un lavoro che non sparisca.
+
+178
+00:07:41,382 --> 00:07:44,206
+Un futuro che sembri ancora lì.
+
+179
+00:07:44,267 --> 00:07:47,448
+Quindi la prossima volta che qualcuno chiama egoista la Gen Z perché non fa figli,
+
+180
+00:07:47,468 --> 00:07:48,880
+mostragli la lista.
+
+181
+00:07:49,734 --> 00:07:51,694
+Non rifiutano di avere una famiglia.
+
+182
+00:07:51,734 --> 00:07:54,707
+Aspettano un mondo che faccia spazio a una famiglia.
+
+183
+00:07:54,747 --> 00:07:58,047
+Quella sera, Maya riapre la porta della stanzetta.
+
+184
+00:07:58,087 --> 00:07:59,616
+Accende la luce.
+
+185
+00:07:59,885 --> 00:08:00,885
+È ancora vuota.
+
+186
+00:08:01,145 --> 00:08:03,557
+Ma questa volta non chiude la porta.
+
+187
+00:08:04,121 --> 00:08:05,721
+E dicci nei commenti.
+
+188
+00:08:05,761 --> 00:08:08,585
+Qual è la casella che aspetti ancora di spuntare?
