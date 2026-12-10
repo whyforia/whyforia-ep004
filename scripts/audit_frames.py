@@ -1,4 +1,5 @@
-# Frame audit (Whyforia rule, 9 Dec 2026): text/cards over faces, heads cut by the frame, unpainted edges.
+# Frame audit (Whyforia rule, 9 Dec 2026): text/cards over faces, heads cut by the frame, unpainted edges,
+# people of different size in the same scene (10 Dec 2026).
 # usage: python3 scripts/audit_frames.py graphics/motion scenes_epNNN <shot list from epNNN.py --list>
 # Every walk/run must pass stride= (kit02 raises otherwise), so skating feet fail loudly.
 import sys,os,math,re,collections
@@ -68,6 +69,9 @@ for k,fn in S.SHOTS.items():
             (cx,cy),r=e[2]
             if (cy-r< -0.2*r or cx<0.3*r or cx>1920-0.3*r) and -2*r<cy and -2*r<cx<1920+2*r and cy<1080:
                 bad.append((k,round(t,2),"EDGE","head cut by frame",f"{cx:.0f},{cy:.0f},r{r:.0f}"))
+        rs=[h[2][1] for _,h in heads if h[2][1]>8]
+        if len(rs)>1 and max(rs)/min(rs)>1.3:   # owner, 10 Dec 2026: no giants next to other people in the same scene
+            bad.append((k,round(t,2),"SCALE","people of different size in one scene",f"{max(rs)/min(rs):.2f}x"))
         for i,e in enumerate(EV):
             if e[0] in("text","card","bubble"):
                 for j,h in heads:
