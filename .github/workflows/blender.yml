@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       scene:
-        description: "script, e.g. blender/ep003/scene.py"
+        description: "script, e.g. blender/ep004/scene.py"
         required: true
       mode:
         description: "stills | clip"

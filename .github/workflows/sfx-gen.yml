@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       jobs:
-        default: sound/ep003/sfx/jobs.json
+        default: sound/ep004/sfx/jobs.json
 permissions:
   contents: write
 jobs:

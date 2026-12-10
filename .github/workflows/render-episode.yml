@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       ep:
-        description: "episode id = montage file name without .py, e.g. ep003"
-        default: "ep003"
+        description: "episode id = montage file name without .py, e.g. ep004"
+        default: "ep004"
         required: true
       scale:
         description: "1 = 1080p preview, 2 = 4K"

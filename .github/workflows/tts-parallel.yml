@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       lines:
-        default: sound/ep003/ep003_lines.json
+        default: sound/ep004/ep004_lines.json
         required: true
       name:
         description: "output folder on voice-tests: lines/<name>/"
-        default: ep003-v2
+        default: ep004-v2
         required: true
       only:
         description: "optional: only these line ids (space/comma separated)"

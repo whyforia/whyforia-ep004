@@ -4,13 +4,13 @@ on:
     inputs:
       dir:
         description: "folder on voice-tests with <id>.wav"
-        default: lines/ep003-v1
+        default: lines/ep004-v1
       lines:
-        default: sound/ep003/ep003_lines.json
+        default: sound/ep004/ep004_lines.json
       only:
         default: ""
       mix:
-        description: "true = check the lines as heard in the final mix (renders:audio/ep003_audio.m4a)"
+        description: "true = check the lines as heard in the final mix (renders:audio/ep004_audio.m4a)"
         default: "false"
 permissions:
   contents: write
@@ -40,8 +40,8 @@ jobs:
         run: |
           (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
           git fetch -q --depth 1 origin renders
-          git show FETCH_HEAD:audio/ep003_audio.m4a > /tmp/mix.m4a
-          git show FETCH_HEAD:audio/ep003_full.timeline.json > /tmp/tl.json
+          git show FETCH_HEAD:audio/ep004_audio.m4a > /tmp/mix.m4a
+          git show FETCH_HEAD:audio/ep004_full.timeline.json > /tmp/tl.json
           mkdir -p "vo/${{ inputs.dir }}"
           python3 - <<'PY'
           import json, subprocess

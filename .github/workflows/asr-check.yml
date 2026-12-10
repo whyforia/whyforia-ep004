@@ -4,7 +4,7 @@ on:
     inputs:
       dir:
         description: "Folder on the voice-tests branch"
-        default: lines/ep003
+        default: lines/ep004
       model:
         default: small.en
       ids:

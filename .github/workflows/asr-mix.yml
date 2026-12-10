@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       ep:
-        description: "episode id, e.g. ep003"
-        default: ep003
+        description: "episode id, e.g. ep004"
+        default: ep004
       model:
         default: large-v3
 permissions:

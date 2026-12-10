@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       items:
-        description: "space separated name=path pairs, path on the voice-tests branch, e.g. b4=lines/ep003/b4.wav"
+        description: "space separated name=path pairs, path on the voice-tests branch, e.g. b4=lines/ep004/b4.wav"
         required: true
 permissions:
   contents: write

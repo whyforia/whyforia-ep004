@@ -6,11 +6,11 @@ on:
     inputs:
       lines:
         description: "lines JSON in the repo"
-        default: sound/ep003/ep003_lines.json
+        default: sound/ep004/ep004_lines.json
         required: true
       name:
         description: "output folder name"
-        default: ep003
+        default: ep004
         required: true
       voice:
         description: "voice preset"
