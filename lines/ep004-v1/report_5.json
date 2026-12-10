@@ -1,17 +1,1 @@
-[
-  {
-    "id": "g7",
-    "text": "And it can turn around. South Korea had the lowest birth rate on Earth.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 31,
-        "ok": true,
-        "dur_s": 4.33,
-        "words_heard": 1.0,
-        "heard": "and it can turn around.  South Korea had the lowest birth rate on Earth.",
-        "gen_s": 4.4
-      }
-    ]
-  }
-]
+[]
