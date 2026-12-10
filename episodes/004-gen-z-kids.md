@@ -37,7 +37,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **b8b** What's changing is the timing, and the number. Among Americans under fifty without kids, the share who say they'll probably never have them rose from under four in ten to almost half in five years.
 - **b9** And the plans are shrinking. A decade ago, young Americans planned on about two point three kids.
 - **b10** Now it's one point eight. Fewer kids, later. Not none.
-- **b11** That's not a generation that stopped wanting. That's a generation that's waiting.
+- **b11** This isn't a generation that stopped wanting. It's a generation that's waiting.
 - **b12** The question is: waiting for what?
 
 ## 2. The price
