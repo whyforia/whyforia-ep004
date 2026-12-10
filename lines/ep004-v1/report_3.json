@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "f6b",
+    "text": "And it's not just the young. Half of all Americans now say AI worries them more than it excites them. In twenty twenty-one, it was about a third.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.07,
+        "words_heard": 0.897,
+        "heard": "And it's not just the young.  Half of all Americans now say AI worries them more than it excites them.  In 2021 it was about a third.",
+        "gen_s": 5.7
+      }
+    ]
+  }
+]
