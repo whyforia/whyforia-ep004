@@ -97,7 +97,7 @@ Characters: Dan and Maya from ep. 002, now a couple, both 27; Maya's mum (Sunday
 - **f7** Most Americans under thirty think AI will make people worse at forming real relationships.
 - **f8** And remember the checklist. Box number two was a stable job.
 - **f9** In our last video, we saw where AI hits first. The first job. The bottom rung of the ladder.
-- **f9b** If the first rung is shaky, everything you build on top of it feels shaky too. A home. A loan. A family.
+- **f9b** If the first rung is shaky, everything you build on top of it feels shaky too. A home. A mortgage. A family.
 - **f10** So, late one night, Dan says it out loud. If a machine can do my job in five years, what can I promise a kid?
 - **f11** And Maya asks the question underneath. What job will our kid even have?
 - **f12** Nobody knows. And a future nobody can picture is exactly the kind of future that makes people wait.
