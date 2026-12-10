@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a3",
+    "text": "Dan looks at his plate. Maya laughs, a little too loud. Nobody answers.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Dan looks at his plate. Maya laughs a little too loud. Nobody answers.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "Pew Research asked Americans aged eighteen to thirty-four without children a simple question.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.714,
+        "heard": "Pure research asked Americans aged 18 to 34 without children.  A simple question.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.714,
+        "heard": "Pure research asked Americans aged 18 to 34 without children. A simple question.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.714,
+        "heard": "Pure research asked Americans aged 18 to 34 without children.  A simple question.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "b8b",
+    "text": "What's changing is the timing, and the number. Among Americans under fifty without kids, the share who say they'll probably never have them rose from under four in ten to almost half in five years.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 11.0,
+        "words_heard": 0.886,
+        "heard": "What's changing is the timing and the number.  Among Americans under 50 without kids, the share who say they'll probably never have  them rose from under 4 in 10 to almost half in 5 years.",
+        "gen_s": 8.4
+      }
+    ]
+  },
+  {
+    "id": "c3b",
+    "text": "And the total jumped by a quarter in just two years.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "And the total jumped by a quarter in just two years.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Dan and Maya go to see a two-bedroom flat. The agent calls the second room cosy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "Dan and Maya go to see a two-bedroom flat.  The agent calls the second room cosy.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "In nineteen seventy, the average American mother had her first child at twenty-one.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.714,
+        "heard": "In 1970, the average American mother had her first child at 21.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.67,
+        "words_heard": 0.714,
+        "heard": "In 1970, the average American mother had her first child at 21.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.714,
+        "heard": "In 1970, the average American mother had her first child at 21.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "In the UN survey across fourteen countries, about one in five said fears about the future would cut their family short.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.952,
+        "heard": "In the UN survey across 14 countries, about one in five said fears about the future would  cut their family short.",
+        "gen_s": 6.2
+      }
+    ]
+  },
+  {
+    "id": "e10",
+    "text": "Just a darker picture of tomorrow.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Just a darker picture of tomorrow.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "Most Americans under thirty think AI will make people worse at forming real relationships.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.929,
+        "heard": "Most Americans under 30 think AI will make people worse at forming real relationships.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "Some people simply don't want children. Among Americans under fifty who don't plan to, that was the top reason.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 0.947,
+        "heard": "Some people simply don't want children among Americans under 50 who don't plan to that was the top reason",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "Even the UN puts it this way. The real crisis isn't that people don't want children. It's that so many can't have the families they want.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.67,
+        "words_heard": 1.0,
+        "heard": "Even the UN puts it this way.  The real crisis isn't that people don't want children.  It's that so many can't have the families they want.",
+        "gen_s": 6.4
+      }
+    ]
+  },
+  {
+    "id": "h7b",
+    "text": "That evening, Maya opens the door to the little room again. She switches on the light.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "That evening Maya opens the door to the little room again.  She switches on the light.",
+        "gen_s": 4.6
+      }
+    ]
+  }
+]
