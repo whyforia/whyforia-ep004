@@ -1,16 +1,16 @@
 [
   {
-    "id": "a1",
-    "text": "Sunday lunch. Maya's mum puts down the potatoes and asks the question.",
+    "id": "b11",
+    "text": "This isn't a generation that stopped wanting. It's a generation that's waiting.",
     "ok": true,
     "tries": [
       {
-        "seed": 31,
+        "seed": 41,
         "ok": true,
-        "dur_s": 4.6,
+        "dur_s": 4.4,
         "words_heard": 1.0,
-        "heard": "Sunday lunch. Maya's mum puts down the potatoes and asks the question.",
-        "gen_s": 2.9
+        "heard": "This isn't a generation that stopped wanting, it's a generation that's waiting.",
+        "gen_s": 3.9
       }
     ]
   }
