@@ -1,17 +1,1 @@
-[
-  {
-    "id": "f9b",
-    "text": "If the first rung is shaky, everything you build on top of it feels shaky too. A home. A mortgage. A family.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 31,
-        "ok": true,
-        "dur_s": 7.6,
-        "words_heard": 0.955,
-        "heard": "If the first run is shaky, everything you build on top of it feels shaky too.  A home, a mortgage, a family.",
-        "gen_s": 7.0
-      }
-    ]
-  }
-]
+[]
