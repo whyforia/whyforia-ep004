@@ -1,17 +1,1 @@
-[
-  {
-    "id": "c3c",
-    "text": "On average, parents of young kids now spend more than a fifth of their income on them.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.47,
-        "words_heard": 1.0,
-        "heard": "On average, parents of young kids now spend more than a fifth of their income on them.",
-        "gen_s": 2.7
-      }
-    ]
-  }
-]
+[]
