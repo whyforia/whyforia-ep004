@@ -1,17 +1,1 @@
-[
-  {
-    "id": "b11",
-    "text": "That's not a generation that stopped wanting. That's a generation that's waiting.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 31,
-        "ok": true,
-        "dur_s": 4.47,
-        "words_heard": 0.917,
-        "heard": "That's not a generation that's stopped wanting, that's a generation that's waiting.",
-        "gen_s": 3.7
-      }
-    ]
-  }
-]
+[]
