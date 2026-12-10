@@ -113,9 +113,10 @@ paths.append(save(s, "ep004_sketch_T2_no_room.png"))
 
 # T3 MAYBE NEVER?
 s, c = canvas()
-c.rectangle(0, 0, W, H); c.set_source_rgb(*hexc("1B1F3A")); c.fill()
-glowc(c, 960, 380, 520, hexc("FFE8A3"), 0.35)
-rrect(c, 640, 120, 640, 760, 10); fillstroke(c, hexc("2E3466"), 10)           # nursery wall
+c.rectangle(0, 0, W, H); c.set_source_rgb(*hexc("9DB4E8")); c.fill()
+c.rectangle(0, 900, W, 180); c.set_source_rgb(*hexc("D9B98F")); c.fill()
+rrect(c, 640, 120, 640, 760, 10); fillstroke(c, hexc("FFF1D6"), 10)           # nursery wall
+glowc(c, 960, 360, 560, hexc("FFE8A3"), 0.55)
 crib(c, 960, 840, 1.0)
 for k, col in enumerate((CORAL, MINT, GOLD, SKYB)):                          # mobile
     a = k * math.pi / 2 + 0.4
