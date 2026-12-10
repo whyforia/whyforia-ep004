@@ -1335,8 +1335,8 @@ def d1(ctx, t, d):
     rrect(ctx, 180, 300, 320, 630, 6)
     fillstroke(ctx, hexc("B5D9C0"), 8)
     fig(AGENT, ctx, t, 760, 960, 1.0, 1, "wave", look=(1, -0.1), mouth="grin", brow="up", talk=0.6)
-    walk(DAN_S, ctx, t, d, 1740, 1360, 1000, "walk", look=(-1, 0), mouth="smile")
-    walk(MAYA_S, ctx, t, d, 1860, 1520, 1000, "walk", look=(-1, 0), mouth="smile")
+    walk(DAN, ctx, t, d, 1680, 1220, 960, "walk", look=(-1, 0), mouth="smile")
+    walk(MAYA, ctx, t, d, 1830, 1460, 960, "walk", look=(-1, 0), mouth="smile")
     title(ctx, t, "2 BEDROOMS", 1300, 160, 100, TEAL, at=0.2)
 
 
@@ -2220,7 +2220,12 @@ def f11(ctx, t, d):
     glowc(ctx, 1290, 600, 520, GOLD, 0.4)
     doorway(ctx, 1290, 1020, 420, 860, hexc("6E5A8A"))
     fig(MAYA, ctx, t, 1290, 1060, 1.15, -1, "chin", look=(-1, 0), mouth="flat", brow="sad")
-    fig(DAN_S, ctx, t, 420, 1060, 1.0, 1, "sit", look=(1, -0.2), mouth="flat", seat=True, glow=SKYB)
+    ctx.save()
+    ctx.translate(520, 1060)
+    ctx.scale(1.15, 1.15)
+    chair(ctx, -40, 0, 1)
+    ctx.restore()
+    fig(DAN, ctx, t, 520, 1060, 1.15, 1, "sit", look=(1, -0.2), mouth="flat", seat=True, glow=SKYB)
 
 
 @shot("f11", 1)
