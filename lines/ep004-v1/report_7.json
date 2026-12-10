@@ -1,0 +1,215 @@
+[
+  {
+    "id": "a6",
+    "text": "They want travel, brunch and freedom. Not nappies and sleepless nights.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "They want travel, brunch and freedom, not nappies and sleepless nights.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "The United Nations went bigger. More than a hundred thousand young adults, in seventy-three countries.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.688,
+        "heard": "The United Nations went bigger \u2013 more than 100,000 young adults in 73 countries.",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.688,
+        "heard": "The United Nations went bigger, more than 100,000 young adults, in 73 countries.",
+        "gen_s": 5.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.6,
+        "words_heard": 0.688,
+        "heard": "The United Nations went bigger, more than 100,000 young adults in 73 countries.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "That's not a generation that stopped wanting. That's a generation that's waiting.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.917,
+        "heard": "That's not a generation that's stopped wanting, that's a generation that's waiting.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "The napkin runs out of space.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "The napkin runs out of space.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "They give you a checklist.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.47,
+        "words_heard": 1.0,
+        "heard": "They give you a checklist.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "text": "It's not that they said no. They said later.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "It's not that they said no, they said later.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "e5b",
+    "text": "In a study of ten thousand young people across ten countries, almost four in ten said climate change made them hesitant to have children.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.4,
+        "words_heard": 0.792,
+        "heard": "In a study of 10,000 young people across 10 countries, almost 4 in 10 said climate change  made them hesitant to have children.",
+        "gen_s": 6.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 7.2,
+        "words_heard": 0.792,
+        "heard": "In a study of 10,000 young people across 10 countries, almost 4 in 10 said climate change made them hesitant to have children.",
+        "gen_s": 6.7
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.67,
+        "words_heard": 0.792,
+        "heard": "In a study of 10,000 young people across 10 countries, almost 4 in 10 said climate change  made them hesitant to have children.",
+        "gen_s": 7.0
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "Here's the honest part first. No big survey has asked this exact question yet.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "Here's the honest part first. No big survey has asked this exact question yet.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "f9b",
+    "text": "If the first rung is shaky, everything you build on top of it feels shaky too. A home. A loan. A family.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.07,
+        "words_heard": 0.955,
+        "heard": "If the first rung is shaky, everything you build on top of it feels shaky too.  A home.  Alone.  A family.",
+        "gen_s": 7.2
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "Part of the drop is teen pregnancies, which are down more than seventy percent since two thousand seven.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.722,
+        "heard": "Part of the drop is teen pregnancies, which are down more than 70% since 2007.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.722,
+        "heard": "Part of the drop is teen pregnancies, which are down more than 70% since 2007.",
+        "gen_s": 5.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.722,
+        "heard": "Part of the drop is teen pregnancies, which are down more than 70% since 2007.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "Her mum hears no. That's not what she said.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "Her mum hears no. That's not what she said.",
+        "gen_s": 3.6
+      }
+    ]
+  }
+]
