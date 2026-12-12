@@ -529,16 +529,17 @@ def a1b(ctx, t, d):
     # mum walks in with the potatoes and puts them down
     dining(ctx, t, wall=WALL2)
     lunch_table(ctx, t, 1180, 760, 1000, steam_on=False)
-    x = walk(MUM, ctx, t, d * 0.6, 200, 760, 1040, "walk", prop="cup", look=(1, 0), mouth="smile") if t < d * 0.6 else None
+    x = walk(MUM, ctx, t, d * 0.6, 200, 760, 1040, "walk", prop="plate", look=(1, 0), mouth="smile") if t < d * 0.6 else None
     if x is None:
         MUM.draw(ctx, t, 760, 1040, 1, "reach", look=(1, 0.3), mouth="grin")
-    dish_x = 870 if t >= d * 0.6 else 200 + 560 * clamp(t / (d * 0.6)) + 110
-    dish_y = 740 if t >= d * 0.6 else 640
-    ellipse(ctx, dish_x, dish_y, 110, 30)
-    fillstroke(ctx, WHITE, 6)
-    for k in range(5):
-        circle(ctx, dish_x - 50 + k * 25, dish_y - 22, 18)
-        fillstroke(ctx, hexc("E8C15A"), 4)
+    if t >= d * 0.6:
+        # the dish now sits on the table, the hand just let go of it
+        dish_x, dish_y = 960, 745
+        ellipse(ctx, dish_x, dish_y, 110, 30)
+        fillstroke(ctx, WHITE, 6)
+        for k in range(5):
+            circle(ctx, dish_x - 50 + k * 25, dish_y - 22, 18)
+            fillstroke(ctx, hexc("E8C15A"), 4)
     if t >= d * 0.6:
         steam(ctx, t, dish_x, dish_y - 40, 0.9)
 
@@ -2272,10 +2273,11 @@ def f12b(ctx, t, d):
         ellipse(ctx, x, 520, 380, 110)
         rgba(ctx, WHITE, 0.7)
         ctx.fill()
-    rrect(ctx, 600, 820, 720, 40, 12)
-    fillstroke(ctx, WOOD, 7)
+    # seat at hip height so they sit ON the bench, not below it (owner, 13 Dec 2026)
     for lx in (660, 1260):
-        line(ctx, [(lx, 860), (lx, 960)], 14, INK)
+        line(ctx, [(lx, 900), (lx, 962)], 14, INK)
+    rrect(ctx, 600, 872, 720, 32, 12)
+    fillstroke(ctx, WOOD, 7)
     fig(DAN, ctx, t, 820, 960, 0.85, 1, "sit", look=(1, -0.3), mouth="flat", seat=True)
     fig(MAYA, ctx, t, 1100, 960, 0.85, 1, "sit", look=(1, -0.3), mouth="flat", seat=True)
     label(ctx, "WAIT", 960, 220, 160, NAVY, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.4))

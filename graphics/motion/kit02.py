@@ -162,6 +162,9 @@ class Char:
             aF, elbowF = 1.5, 0.1
         elif action == "slump":
             aF, aB, elbowF, elbowB = 0.05, -0.05, 0.05, 0.05
+        if prop == "plate":
+            # carrying a dish: forearm level, hand under the plate (owner, 13 Dec 2026)
+            aF, elbowF = 0.55, 1.05
         ctx.translate(sway * 0.3, bob)
         if seated:
             ctx.translate(0, 66)
@@ -417,6 +420,15 @@ class Char:
             rrect(ctx, h[0] - 4, h[1] - 18, 26, 10, 2)
             rgba(ctx, WOOD, alpha)
             ctx.fill()
+        elif prop == "plate":
+            ctx.save()
+            ctx.translate(h[0] + 34, h[1] - 10)
+            ctx.new_path(); ctx.save(); ctx.scale(1, 0.27); ctx.arc(0, 0, 80, 0, 2 * math.pi); ctx.restore()
+            fillstroke(ctx, WHITE, 5, alpha)
+            for k_ in range(5):
+                ctx.new_path(); ctx.arc(-36 + k_ * 18, -14, 13, 0, 2 * math.pi)
+                fillstroke(ctx, hexc("E8C15A"), 3, alpha)
+            ctx.restore()
         elif prop == "gavel":
             ctx.save()
             ctx.translate(h[0], h[1])
