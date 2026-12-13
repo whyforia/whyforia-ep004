@@ -569,9 +569,9 @@ def a3(ctx, t, d):
     fig(DAN, ctx, t, 760, 1420, 1.6, 1, "sit", look=(0.4, 1), mouth="flat", brow="sad", seat=True)
     rrect(ctx, -100, 860, W + 200, 300, 0)
     fillstroke(ctx, hexc("F4E6CC"), 8)
-    ellipse(ctx, 1160, 900, 220, 52)
+    ellipse(ctx, 760, 900, 220, 52)
     fillstroke(ctx, WHITE, 7)
-    px = 1080 + 140 * math.sin(t * 1.4)
+    px = 760 + 120 * math.sin(t * 1.4)
     circle(ctx, px, 890, 16)
     fillstroke(ctx, MINT, 4)
 
