@@ -34,6 +34,7 @@ DAD = Char("man", seed=4, skin=hexc("B07A55"), body=hexc("5C9EAD"), hair=hexc("D
 AGENT = Char("banker", seed=7, skin=hexc("EAC6A0"), tie=GOLD)
 DAN_S = Char("dan", seed=1, skin=hexc("F1C9A5"), scale=0.62)
 MAYA_S = Char("maya", seed=2, skin=hexc("B07A55"), hair=hexc("7A4528"), hair_style="pony", scale=0.62)
+KID = Char("man", seed=12, skin=hexc("D9A77F"), body=hexc("F4A261"), hair=hexc("5A3A22"), hair_style="short", scale=0.5)
 YOUNG = [Char(k, seed=s, skin=Char.SKINS[s % 5], scale=0.55) for k, s in
          (("man", 11), ("woman", 12), ("dan", 13), ("maya", 14), ("man", 15), ("woman", 16))]
 
@@ -189,21 +190,26 @@ def dining(ctx, t, wall=WALL, sun=True):
         fillstroke(ctx, c, 4)
 
 
-def lunch_table(ctx, t, x, y, w=900, steam_on=True):
+def lunch_table(ctx, t, x, y, w=900, steam_on=True, plates=None, dish=True, dish_x=None):
+    """plates: x of each diner (a plate right in front of each person); dish=False leaves the middle empty."""
     rrect(ctx, x - w / 2, y, w, 34, 12)
     fillstroke(ctx, hexc("F4E6CC"), 8)
     for lx in (x - w / 2 + 40, x + w / 2 - 60):
         line(ctx, [(lx, y + 34), (lx, y + 260)], 16, INK)
         line(ctx, [(lx, y + 34), (lx, y + 260)], 8, WOOD2)
-    ellipse(ctx, x, y - 10, 110, 30)
-    fillstroke(ctx, WHITE, 6)
-    for k in range(6):
-        circle(ctx, x - 60 + k * 24, y - 30 - 8 * (k % 2), 18)
-        fillstroke(ctx, hexc("E8C15A"), 4)
-    if steam_on:
-        steam(ctx, t, x - 20, y - 50, 0.8)
-        steam(ctx, t + 0.5, x + 30, y - 50, 0.7)
-    for px in (x - w / 2 + 130, x + w / 2 - 130):
+    if dish:
+        x0 = x
+        x = dish_x if dish_x is not None else x
+        ellipse(ctx, x, y - 10, 110, 30)
+        fillstroke(ctx, WHITE, 6)
+        for k in range(6):
+            circle(ctx, x - 60 + k * 24, y - 30 - 8 * (k % 2), 18)
+            fillstroke(ctx, hexc("E8C15A"), 4)
+        if steam_on:
+            steam(ctx, t, x - 20, y - 50, 0.8)
+            steam(ctx, t + 0.5, x + 30, y - 50, 0.7)
+        x = x0
+    for px in (plates if plates is not None else (x - w / 2 + 130, x + w / 2 - 130)):
         ellipse(ctx, px, y - 4, 70, 18)
         fillstroke(ctx, WHITE, 5)
 
@@ -520,27 +526,27 @@ def a1(ctx, t, d):
         dining(ctx, t)
         fig(DAN, ctx, t, 520, 1060, 0.95, 1, "sit", look=(1, 0), mouth="smile", seat=True)
         fig(MAYA, ctx, t, 1400, 1060, 0.95, -1, "sit", look=(-1, 0), mouth="smile", seat=True)
-        lunch_table(ctx, t, 960, 760, 1100)
+        lunch_table(ctx, t, 960, 760, 1100, plates=(520, 1400))
     title(ctx, t, "SUNDAY LUNCH", 960, 130, 100, INK, at=0.3)
 
 
 @shot("a1", 1)
 def a1b(ctx, t, d):
-    # mum walks in with the potatoes and puts them down
+    # mum walks in with the potatoes; Dan and Maya are already seated, a plate in front of each
     dining(ctx, t, wall=WALL2)
-    lunch_table(ctx, t, 1180, 760, 1000, steam_on=False)
-    x = walk(MUM, ctx, t, d * 0.6, 200, 760, 1040, "walk", prop="plate", look=(1, 0), mouth="smile") if t < d * 0.6 else None
+    fig(DAN, ctx, t, 1020, 1060, 0.95, -1, "sit", look=(-1, 0), mouth="smile", seat=True)
+    fig(MAYA, ctx, t, 1560, 1060, 0.95, -1, "sit", look=(-1, 0), mouth="smile", seat=True)
+    lunch_table(ctx, t, 1180, 760, 1000, steam_on=False, plates=(1020, 1560), dish=False)
+    x = walk(MUM, ctx, t, d * 0.6, 120, 560, 1040, "walk", prop="plate", look=(1, 0), mouth="smile") if t < d * 0.6 else None
     if x is None:
-        MUM.draw(ctx, t, 760, 1040, 1, "reach", look=(1, 0.3), mouth="grin")
-    if t >= d * 0.6:
-        # the dish now sits on the table, the hand just let go of it
-        dish_x, dish_y = 960, 745
+        MUM.draw(ctx, t, 560, 1040, 1, "reach", look=(1, 0.3), mouth="grin")
+        # the dish now sits on the table, between the two of them, the hand just let go of it
+        dish_x, dish_y = 780, 745
         ellipse(ctx, dish_x, dish_y, 110, 30)
         fillstroke(ctx, WHITE, 6)
         for k in range(5):
             circle(ctx, dish_x - 50 + k * 25, dish_y - 22, 18)
             fillstroke(ctx, hexc("E8C15A"), 4)
-    if t >= d * 0.6:
         steam(ctx, t, dish_x, dish_y - 40, 0.9)
 
 
@@ -572,19 +578,23 @@ def a3(ctx, t, d):
 
 @shot("a3", 1)
 def a3b(ctx, t, d):
-    # Maya laughs too loud, mum waits, a clock ticks; silence lines
+    # Maya laughs too loud, Dan stays quiet, mum stands at the table and waits; a clock ticks
     grad(ctx, WALL, hexc("F6DDB8"))
-    fig(MAYA, ctx, t, 640, 1150, 1.15, 1, "sit", look=(1, -0.2), mouth="grin", brow="up", seat=True, blush=0.6)
-    fig(MUM, ctx, t, 1320, 1150, 1.15, -1, "sit", look=(-1, 0), mouth="flat", brow="up", seat=True)
+    fig(MAYA, ctx, t, 520, 1150, 1.15, 1, "sit", look=(1, -0.2), mouth="grin", brow="up", seat=True, blush=0.6)
+    fig(DAN, ctx, t, 1000, 1150, 1.15, 1, "sit", look=(0.5, 1), mouth="flat", brow="sad", seat=True)
+    fig(MUM, ctx, t, 1500, 1150, 1.15, -1, "idle", look=(-1, 0.3), mouth="flat", brow="up")
     rrect(ctx, -100, 820, W + 200, 300, 0)
     fillstroke(ctx, hexc("F4E6CC"), 8)
-    circle(ctx, 980, 170, 80)
+    for px in (520, 1000):
+        ellipse(ctx, px, 836, 120, 26)
+        fillstroke(ctx, WHITE, 6)
+    circle(ctx, 1760, 170, 80)
     fillstroke(ctx, WHITE, 8)
     an = -math.pi / 2 + t * 1.5
-    line(ctx, [(980, 170), (980 + 60 * math.cos(an), 170 + 60 * math.sin(an))], 7, INK)
+    line(ctx, [(1760, 170), (1760 + 60 * math.cos(an), 170 + 60 * math.sin(an))], 7, INK)
     for k in range(3):
         a_ = (t * 0.8 + k / 3) % 1
-        label(ctx, ".", 960 + (k - 1) * 70, 420 - 40 * a_, 120, GREY, shadow=False, a=1 - a_)
+        label(ctx, ".", 760 + (k - 1) * 70, 300 - 40 * a_, 120, GREY, shadow=False, a=1 - a_)
 
 
 @shot("a4")
@@ -1617,12 +1627,66 @@ def storm_window(ctx, t, x, y, w, h, storm=1.0):
     line(ctx, [(x + w / 2, y), (x + w / 2, y + h)], 8, INK)
 
 
+def kid_in_bed(ctx, t, x, y):
+    """A small child sitting up in bed (legs under the blanket, drawn after), smiling and pointing at the window."""
+    bob = 4 * math.sin(t * 3)
+    rrect(ctx, x - 70, y - 130 + bob, 140, 150, 40)
+    fillstroke(ctx, hexc("F4A261"), 7)
+    # arm raised forward towards the window (elbow bends forward), waving a little
+    sh = (x + 50, y - 100 + bob)
+    el = (x + 120, y - 150 + bob)
+    hd = (x + 150 + 12 * math.sin(t * 5), y - 240 + bob)
+    line(ctx, [sh, el, hd], 22, INK)
+    line(ctx, [sh, el, hd], 12, hexc("F4A261"))
+    circle(ctx, hd[0], hd[1], 18)
+    fillstroke(ctx, hexc("D9A77F"), 5)
+    hx, hy = x + 10, y - 210 + bob
+    circle(ctx, hx, hy, 82)
+    fillstroke(ctx, hexc("D9A77F"), 7)
+    ctx.new_path()
+    ctx.arc(hx, hy, 82, math.pi * 1.05, math.pi * 1.95)
+    ctx.close_path()
+    fillstroke(ctx, hexc("5A3A22"), 6)
+    for ex in (16, 52):
+        circle(ctx, hx + ex, hy - 4, 13)
+        fillstroke(ctx, WHITE, 4)
+        circle(ctx, hx + ex + 4, hy - 9, 6)
+        rgba(ctx, INK)
+        ctx.fill()
+    ctx.new_path()
+    ctx.arc(hx + 34, hy + 22, 26, 0.15 * math.pi, 0.85 * math.pi)
+    ctx.set_line_width(7)
+    rgba(ctx, INK)
+    ctx.stroke()
+    circle(ctx, hx + 70, hy + 22, 12)
+    rgba(ctx, CORAL, 0.35)
+    ctx.fill()
+
+
 @shot("e1")
 def e1(ctx, t, d):
     # the question to the viewer: the little room's window, the sky turning
     grad(ctx, hexc("FFF1D6"), hexc("F2DDB8"))
-    storm_window(ctx, t, 560, 160, 800, 560, k_(t, 0.2, d))
-    cot(ctx, 960, 1060, 0.9)
+    storm_window(ctx, t, 560, 160, 800, 560, 0.15 * k_(t, 0.2, d))
+    glowc(ctx, 1200, 260, 160, GOLD, 0.5)
+    rrect(ctx, -100, 1000, W + 200, 200, 0)
+    fillstroke(ctx, hexc("E2C49A"), 7)
+    # a small bed under the window; the child sits up in it, legs under the blanket, smiling at the sky
+    rrect(ctx, 600, 820, 760, 120, 24)
+    fillstroke(ctx, hexc("8FB8E0"), 7)
+    for lx in (620, 1320):
+        rrect(ctx, lx, 940, 24, 70, 6)
+        fillstroke(ctx, WOOD2, 5)
+    rrect(ctx, 590, 700, 40, 260, 12)
+    fillstroke(ctx, WOOD, 7)
+    rrect(ctx, 640, 770, 150, 60, 24)
+    fillstroke(ctx, WHITE, 6)
+    kid_in_bed(ctx, t, 830, 800)
+    rrect(ctx, 720, 800, 640, 90, 30)
+    fillstroke(ctx, hexc("F7C6D9"), 7)
+    for k in range(5):
+        circle(ctx, 790 + k * 120, 845, 14)
+        fillstroke(ctx, WHITE, 3)
     chapter(ctx, t, d, 4, "THE FEAR", CORAL)
 
 
@@ -2520,7 +2584,7 @@ def h1(ctx, t, d):
         fig(MUM, ctx, t, 960, 1060, 0.95, 1, "sit", look=(1, 0), mouth="flat", brow="up", seat=True)
         fig(DAN, ctx, t, 420, 1060, 0.95, 1, "sit", look=(1, 0), mouth="flat", seat=True)
         fig(MAYA, ctx, t, 1500, 1060, 0.95, -1, "sit", look=(-1, 0), mouth="flat", seat=True)
-        lunch_table(ctx, t, 960, 780, 1500)
+        lunch_table(ctx, t, 960, 780, 1500, plates=(420, 960, 1500), dish_x=690)
     chapter(ctx, t, d, 7, "SUNDAY, AGAIN", GOLD)
 
 
