@@ -103,15 +103,15 @@ Drei von zehn sagten, sie seien unsicher.
 Nur etwa einer von fünf sagte klar nein.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Und jetzt eine Überraschung.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Junge Männer sagten häufiger ja als junge Frauen.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57 %, gegenüber 45 %.
 
 30

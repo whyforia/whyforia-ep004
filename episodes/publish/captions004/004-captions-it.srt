@@ -103,15 +103,15 @@ Tre su dieci hanno detto che non sono sicuri.
 Solo circa uno su cinque ha detto un no netto.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Ed ecco una sorpresa.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 I ragazzi hanno detto sì più spesso delle ragazze.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57%, contro 45%.
 
 30

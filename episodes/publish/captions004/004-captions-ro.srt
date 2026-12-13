@@ -103,15 +103,15 @@ Trei din zece au spus că nu sunt siguri.
 Doar cam unul din cinci a spus un nu clar.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Și iată o surpriză.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Tinerii bărbați au spus da mai des decât tinerele femei.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57%, față de 45%.
 
 30

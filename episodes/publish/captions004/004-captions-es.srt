@@ -103,15 +103,15 @@ Tres de cada diez dijeron que no están seguros.
 Solo uno de cada cinco dijo un no claro.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Y aquí viene una sorpresa.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Los hombres jóvenes dijeron que sí más que las mujeres jóvenes.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57%, frente a 45%.
 
 30

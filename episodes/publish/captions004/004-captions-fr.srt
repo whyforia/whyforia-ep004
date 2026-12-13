@@ -103,15 +103,15 @@ Trois sur dix ont dit qu'ils ne savent pas.
 Seulement un sur cinq environ a dit un non clair.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Et voici une surprise.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Les jeunes hommes ont plus souvent dit oui que les jeunes femmes.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57 %, contre 45 %.
 
 30

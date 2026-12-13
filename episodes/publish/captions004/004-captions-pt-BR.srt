@@ -103,15 +103,15 @@ Três em cada dez disseram que não têm certeza.
 Só cerca de um em cada cinco disse um não claro.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 E aqui vai uma surpresa.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Os rapazes disseram sim mais do que as moças.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 57%, contra 45%.
 
 30

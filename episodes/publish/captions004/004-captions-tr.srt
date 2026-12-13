@@ -103,15 +103,15 @@ Onda üçü emin olmadığını söyledi.
 Sadece beşte biri kadarı net bir hayır dedi.
 
 27
-00:01:11,500 --> 00:01:11,920
+00:01:11,500 --> 00:01:12,680
 Ve işte bir sürpriz.
 
 28
-00:01:11,940 --> 00:01:11,920
+00:01:12,700 --> 00:01:16,200
 Genç erkekler genç kadınlardan daha sık evet dedi.
 
 29
-00:01:11,940 --> 00:01:12,940
+00:01:16,220 --> 00:01:17,960
 %57'ye karşı %45.
 
 30
